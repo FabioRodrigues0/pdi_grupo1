@@ -7,13 +7,13 @@
 
 - **Interpretações:**
     - **(a)** O aluno tinha consigo um portátil;
-    - **(b)** O bibliotecário usou o portátil para ver o aluno atráves da câmara (webcam);
+    - **(b)** O bibliotecário usou o portátil para ver o aluno através da câmara (webcam);
 
 - **Origem:** Ambiguidade de adjunto, não fica claro quem tinha a posse do portátil
 
 - **Reformulações:**
      1. O bibliotecário viu que o aluno tinha consigo um portátil;
-     2. O bibliotecário viu, atráves da webcam do portátil, o aluno;
+     2. O bibliotecário viu, através da webcam do portátil, o aluno;
 
 ## Frase 2
 > «Todos os utilizadores requisitaram um livro.»
@@ -21,10 +21,10 @@
 - **Tipo:**Semântica
 
 - **Interpretações:**
-    - **(a)** Podem ter requisitado o mesmo livro ou diferentes;
+    - **(a)** Podem ter requisitado o mesmo livro ou livros diferentes;
     - **(b)** O mesmo livro foi requisitado por vários utilizadores;
 
-- **Origem:** Quatificadores e escopo (todos e um)
+- **Origem:** Quantificadores e escopo (todos e um)
 
 - **Reformulações:**
      1. Todos os utilizadores requisitaram um livro diferente;
@@ -36,14 +36,16 @@
 - **Tipo:** Lexical
 
 - **Interpretações:**
-    - **(a):** Pode referir-se a obra de construção;
-    - **(b):** Pode referir-se a obra de arte, ex. quadro;
+    - **(a):** Pode referir-se a obra de construção, como um edificio a ser reparado;
+    - **(b):** Pode referir-se a obra de arte, por exemplo, um quadro a ser restaurado;
+     - **(c):** Pode referir-se a um livro que está a ser reparado;
 
-- **Origem:** Polissemia, "obra" compreende significados comuns;
+- **Origem:** Polissemia, "obra" compreende significados comuns,aqui é o resultado de um trabalho;
 
 - **Reformulações:**
-     1. O construtor civil diz que a obra no edificio está em reparação;
-     2. A obra de arte do Pintor Picasso está em reparação;
+     1. O construtor civil diz que a obra no edifício está em reparação;
+     2. O Quadro está em reparação;
+     3. O livro está a ser restaurado;
 
 ## Frase 4
 > «O Pedro disse ao Rui que ele tinha uma multa.» 
@@ -67,8 +69,8 @@
 
 - **Interpretações:**
     - **(a):** Literalmente o que frase está a transmitir, felicidade por o sistema estar em baixo;
-    - **(b):** De forma implicita ou ironica, não está satisfeito;
-    - **(c):** De forma indirecta quer que reparem o catálogo;
+    - **(b):** De forma implícita ou irónica, não está satisfeito;
+    - **(c):** De forma indireta quer que reparem o catálogo;
 
 - **Origem:** Ironia (diz-se o contrário do que se pensa ex. que maravilha)
 
@@ -83,7 +85,7 @@
 
 - **Interpretações:**
     - **(a):** A procura refere-se a Relatórios e teses, ambos de 2025;
-    - **(b):** A procura refere-se a teses de 2025, mas não é clara relativamente aos relatórios;
+    - **(b):** A procura refere-se a teses de 2025, mas sem data específica relativamente aos relatórios;
 
 - **Origem:** ambiguidade de adjunto ("de 2025")
 
@@ -97,14 +99,14 @@
 - **Tipo:** Lexical
 
 - **Interpretações:**
-    - **(a):** Pode referir-se a um nome de um livro na biblioteca ou de uma canção de um album;
-    - **(b):** Pode referir-se a um ativo financeiro no setor economico;
+    - **(a):** Pode referir-se a um nome de um livro na biblioteca ou de uma canção de um álbum;
+    - **(b):** Pode referir-se a um ativo financeiro no setor económico;
 
-- **Origem:** Polissemia (titulo possui significados relacionados que denominam o nome de algo identificavel)
+- **Origem:** Polissemia (título possui significados relacionados que denominam o nome de algo identificavel)
 
 - **Reformulações:**
      1. Encontrei o título do livro no catálogo da biblioteca;
-     2. Encontrei o titulo das ações que quero investir no catálogo do meu banco;
+     2. Encontrei as ações em que investir no catálogo do meu banco;
 
 ## Frase 8
 > «Pode deixar a mochila à entrada?»
@@ -118,7 +120,7 @@
 - **Origem:** Pedido indireto (apesar de ser formulado como pergunta não está propriamente a questionar)
 
 - **Reformulações:**
-     1. Quer entrar com ou sem mochila?
+     1.Tem a possibilidade de deixar a mochila à entrada, ou prefere ficar com ela?
      2. Não é permitido entrar com mochila, deixe à entrada.
   
 
@@ -131,7 +133,7 @@
 
 - **Interpretações:**
     - **(a)**  O Rui sugere ao seu filho e ao Pedro;
-    - **(b)**  O Rui sugere ao filho do Pedro e ao proprio Pedro;
+    - **(b)**  O Rui sugere ao filho do Pedro e ao próprio Pedro;
 
 - **Origem:** Referência e anáfora ("e ao seu" não torna claro de quem é o filho do Pedro ou do Rui)
 
@@ -155,29 +157,29 @@
      2. O treinador procurou livros técnicos de Basquetebol e biografias, estas sem tema específico;
 
 ### Frase 3
-> «Fantástico, quer ajuda para colocar o livro de golfe no sitio correto?»
-- **Contexto:** O bibliotecario fala com um aluno que deixou o livro no sitio errado;
+> «Fantástico, quer ajuda para colocar o livro de golfe no sítio correto?»
+- **Contexto:** O bibliotecário fala com um aluno que deixou o livro no sítio errado;
 - **Tipo:** Pragmática 
 
 - **Interpretações:**
-    - **(a):** Literalmente o que frase está a transmitir, ajuda para colocar o livro no sitio;
-    - **(b):** De forma implicita ou ironica, não está satisfeito (fantástico)
-    - **(c):** De forma indirecta quer que a pessoa coloque o livro no sitio;
+    - **(a):** Literalmente o que frase está a transmitir, ajuda para colocar o livro no sítio;
+    - **(b):** De forma implícita ou irónica, não está satisfeito (fantástico)
+    - **(c):** De forma indireta quer que a pessoa coloque o livro no sítio;
 
-- **Origem:** Ironia (diz-se o contrário do que se pensa ex. que fantastico) e Pedido indireto (apesar de ser formulado como pergunta não está propriamente a questionar)
+- **Origem:** Ironia (diz-se o contrário do que se pensa ex. que fantástico) e Pedido indireto (apesar de ser formulado como pergunta não está propriamente a questionar)
 
 - **Reformulações:**
-     1. É preciso organização, pode colocar o livro no sitio certo!;
-     2. A biblioteca tem que estar arrumada, coloque o livro no sitio por favor;
+     1. Não estou satisfeito porque o livro de golfe foi deixado no sitio errado;
+     2. A biblioteca tem que estar arrumada, coloque o livro no sítio por favor;
 
-## Frase 4
+### Frase 4
 > «O aluno precisa do livro para a prova.»
 
 - **Tipo:** Lexical
 
 - **Interpretações:**
     - **(a):** Pode referir-se a prova enquanto competição, ex. prova de atletismo;
-    - **(b):** Pode referir-se a prova no ambito academico ex. prova de bioquímica ou fisíologia;
+    - **(b):** Pode referir-se a prova no âmbito académico ex. prova de bioquímica ou fisiologia;
 
 - **Origem:** Polissemia (prova possui significados relacionados que denominam situações de avaliação e classificação)
 
@@ -186,12 +188,9 @@
      2. O aluno precisa do livro para a prova de anatomia;
 
 
-## Referências Bibliográficas
 
-- Teixeira, H. (2026). *Aula 6 – Ambiguidade, semântica, mapas e ontologia*. ISPGAYA.
-- Prezia, D. J. (s.d.). *Ambiguidade* [Apresentação de diapositivos]. SlideShare. https://pt.slideshare.net/slideshow/ambiguidade-44934255/44934255 (consultado em 12/11/2026)
 
-## Regras Emprestimo
+## Regras Empréstimo
 
 ### R1
 > R1 — «Os estudantes podem requisitar até 5 livros durante 15 dias.»
@@ -199,22 +198,24 @@
 |Ambiguidade|Decisão|
 | :-------: |:-----:|
 |até 5 (entra ou não o 5) |<= 5|
-|5 em simultanêo ou total| 5 em simultanêo
-|durante 15 dias (até 5 a cada 15 dias, ou apenas nos próximos 15 dias?)|cada emprestimo 15 dias (prazo)|
-|Dias uteis ou corridos?| Dias corridos apartir do dia posterior a requesição|
+|5 em simultâneo ou total| 5 em simultâneo
+|durante 15 dias (até 5 a cada 15 dias, ou apenas nos próximos 15 dias?)|cada empréstimo 15 dias (prazo)|
+| O prazo de 15 dias aplica-se a todos os livros? | Não: os livros da categoria «reserva» têm prazo de 3 dias 
+|Dias úteis ou corridos?| Em todos os livros, Dias corridos a partir do dia posterior a requisição|
 
 ```
-SE perfil="estudante" ENTÃO
+SE perfil = "estudante" ENTÃO
     SE tipo_documento = "livro" ENTÃO
         SE n_emprestimos_ativos < 5 ENTÃO
-            permitir requisição;
-            Defenir prazo como 15 dias corridos;
+            permitir requisição
+            SE categoria = "reserva" ENTÃO
+                definir prazo como 3 dias corridos
+            SENÃO
+                definir prazo como 15 dias corridos
         SENÃO
-         recusar ("limite de 5 livros atingindo" )
+            recusar ("Limite de 5 livros atingido.")
     SENÃO
-      recusar ("Apenas livros podem ser requisitados")
-SENÃO
-recusar ("apenas os estudantes podem requisitar livros")
+        recusar ("Os estudantes só podem requisitar livros.")
 ```
     
 
@@ -224,38 +225,36 @@ recusar ("apenas os estudantes podem requisitar livros")
 |Ambiguidade|Decisão|
 | :-------: |:-----:|
 |Quão maiores são os prazos?|60 dias corridos|
-|Quantos documentos podem requisitar? |<= 5 em simultanêo|
-|Pagam multas de atraso?|Sim, mas apenas obras de reversa nas restantes não|
-|O que são obras de Reversa?| Obras que pertecem  as Bibliográfias das UC dos cursos da faculdade, enquanto constarem dessas bibliografias|
-|Como se distingue obras de reserva das restantes?|Tem que incluir na categoria, "reserva" (bliografia UC) ou "geral" (todas as outras)
+|Quantos documentos podem requisitar? |<= 5 em simultâneo|
+|Pagam multas de atraso?|Sim, mas apenas obras de reserva nas restantes não|
+|O que são obras de reserva?| Obras que pertencem  às bibliografias das UC dos cursos da faculdade, enquanto constarem dessas bibliografias|
+|Como se distingue obras de reserva das restantes?|Tem que incluir na categoria, "reserva" (bibliografia UC) ou "geral" (todas as outras)
 |Que tipo de documento entram nas obras de reserva?| Apenas Livros|
-|Quantas obras de reserva podem ser requisitadas?| <= 3, incluidas no limite de 5|
-|Quantos dias podem requisistar obras de reserva?| 3 dias corridos|
+|Quantas obras de reserva podem ser requisitadas?| <= 3, incluídas no limite de 5|
+|Quantos dias podem requisitar obras de reserva?| 3 dias corridos|
 | O "exceto" aplica-se só às multas ou também aos prazos maiores? | Às duas: nas obras de reserva, os docentes têm o prazo de 3 dias e pagam multa, tal como os estudantes |
 
 ```
-SE perfil="docente" ENTÃO
-    SE categoria="geral" E tipo_documento=livro ENTÃO
+SE perfil = "docente" ENTÃO
+    SE categoria = "geral" E tipo_documento = "livro" ENTÃO
         SE n_emprestimos_ativos < 5 ENTÃO
-            permitir requição;
-            Defenir prazo como 60 dias corridos;
-            Multa não aplicavel;
+            permitir requisição
+            definir prazo como 60 dias corridos
+            isentar de multa
         SENÃO
-            recusar ("limite de 5 obras atingidas")
-    
-    SENÃO SE categoria="reserva" E tipo_documento=livro ENTÃO
-        SE n_emprestimos_ativos <5 ENTÃO
-            SE n_emprestimos_reserva_ativos <3 ENTÃO
-                permitir requisição;
-                Defenir prazo de 3 dias corridos;
-                Multa aplicavél;
+            recusar ("Limite de 5 obras atingido.")
+    SENÃO SE categoria = "reserva" E tipo_documento = "livro" ENTÃO
+        SE n_emprestimos_ativos < 5 ENTÃO
+            SE n_emprestimos_reserva_ativos < 3 ENTÃO
+                permitir requisição
+                definir prazo como 3 dias corridos
+                aplicar multa por atraso (valor definido na R3)
             SENÃO
-                recusar("limite de 3 livros da categoria reserva atingido")
+                recusar ("Limite de 3 livros da categoria reserva atingido.")
         SENÃO
-            recusar("limite de 5 obras atingido")
+            recusar ("Limite de 5 obras atingido.")
     SENÃO
-        ("Os docentes não podem requisitar este tipo de documentos")
-        
+        recusar ("Os docentes não podem requisitar este tipo de documento.")
 ```
 ### R3
 > «É aplicada uma multa de 0,50 € por dia a partir do terceiro dia de atraso.»
@@ -263,29 +262,28 @@ SE perfil="docente" ENTÃO
 |Ambiguidade|Decisão|
 | :-------: |:-----:|
 |A quem se aplica a multa?|Estudantes em todas as obras; docentes só nas obras de reserva|
-|Apartir de que dia se cobra?|No 3º dia de atraso inclusive, do prazo em questão. Até devolver o livro, dias 1 e 2 são tolerancia|
+|A partir de que dia se cobra?|No 3º dia de atraso inclusive, do prazo em questão. Até devolver o livro, dias 1 e 2 são tolerância|
 |Multa por documento ou utilizador?|Por documento/obra|
 |Qual o valor da multa?| 0.50€ por dia corrido
-|Valor máximo anual de multas| 100€, se atingir este valor não pode requisitar livros até ao final do ano lectivo|
+|Valor máximo anual de multas| 100€, se atingir este valor não pode requisitar livros até ao final do ano letivo|
 
 ```
-SE perfil="estudante" ENTÃO
+SE perfil = "estudante" ENTÃO
     SE dias_atraso >= 3 ENTÃO
-        Aplicar multas (dias_atraso -2 dias tolerancia) x 0,50€ (em qualquer categoria)
-    
-    SENÃO (Não aplicar multa, dia 1 e 2 de tolerância)
-
+        aplicar multa de (dias_atraso - 2) × 0,50 € (em qualquer categoria)
+    SENÃO
+        não aplicar multa (dias 1 e 2 de tolerância)
 SENÃO SE perfil = "docente" ENTÃO
     SE categoria = "reserva" ENTÃO
         SE dias_atraso >= 3 ENTÃO
-            Aplicar (dias_atraso -2 dias tolerancia) x 0,50€ (Apenas em categoria reserva)
-            SENÃO
-                ("Não aplicar multa, dia 1 e 2 de tolerancia")
+            aplicar multa de (dias_atraso - 2) × 0,50 € (apenas na categoria reserva)
+        SENÃO
+            não aplicar multa (dias 1 e 2 de tolerância)
     SENÃO
-        ("Isentar docentes com obras de categoria geral)
+        isentar de multa (docente com obra geral)
 
-SE total_multas_ao >=100€ ENTÃO
-    bloquear requisições até ao fim do ano lectivo
+SE total_multas_ano >= 100 € ENTÃO
+    bloquear requisições até ao fim do ano letivo
 ```
 ### R4
 > «As obras raras só podem ser consultadas na sala de leitura por utilizadores autorizados.»
@@ -308,3 +306,12 @@ SE categoria = "rara" ENTÃO
     SENÃO
         recusar ("Precisa de autorização do bibliotecário.")
 ```
+
+## Referências Bibliográficas
+
+- Teixeira, H. (2026). *Aula 6 – Ambiguidade, semântica, mapas e ontologia*. ISPGAYA.
+- Teixeira, H. (2026). *Aula 5 - HTML, XML E JSON.*. ISPGAYA.
+- Prezia, D. J. (s.d.). *Ambiguidade* [Apresentação de diapositivos]. SlideShare. https://pt.slideshare.net/slideshow/ambiguidade-44934255/44934255 (consultado em 12/11/2026)
+- https://www.w3schools.com/ (consultado em 18/11/2026)
+- https://www.xmlvalidation.com/ (consultado em 18/11/2026)
+- https://jsonlint.com/ (consultado em 18/11/2026)

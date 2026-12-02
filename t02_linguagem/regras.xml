@@ -5,6 +5,10 @@
     <condicao campo="tipo_documento" operador="=" valor="livro"/>
     <condicao campo="n_emprestimos_ativos" operador="&lt;" valor="5" unidade="documentos"/>
     <prazo valor="15" unidade="dias_corridos"/>
+    <excecao>
+      <condicao campo="categoria" operador="=" valor="reserva"/>
+      <prazo valor="3" unidade="dias_corridos"/>
+    </excecao>
   </regra>
 
   <regra id="R2" perfil="docente">
@@ -41,7 +45,7 @@
     <condicao campo="perfil" operador="em" valor="docente estudante"/>
     <condicao campo="autorizado" operador="=" valor="verdadeiro"/>
     <condicao campo="categoria" operador="=" valor="rara"/>
-    <condicao campo="tipo_documento" operador="em" valor="livro manuscrito"/>
+    <condicao campo="tipo_documento" operador="=" valor="livro"/>
     <condicao campo="local" operador="=" valor="sala_de_leitura"/>
     <requisicao permitida="nao"/>
   </regra>
