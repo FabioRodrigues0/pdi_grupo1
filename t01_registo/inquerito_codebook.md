@@ -1,76 +1,74 @@
 # REGRA DE ANONIMIZAÇÃO GERAL 
+
 como fizemos o inquérito no google forms, não são recolhidos nomes nem emails.  R01, R02, ...
 
 ## IDADE:
 
-tipo - inteiro
+**Tipo:** `inteiro`
 
-domínio - 0 a 65+
+**Domínio:** `0` a `65+`
 
-regra de anonimização - nao considerámos essencial codificar a idade.
-
+**Regra de anonimização:**
+- Não considerámos essencial codificar a idade.
 
 ## NÚMERO DE LIVROS LIDOS:
 
-tipo - inteiro
+**Tipo:** `inteiro`
 
-domínio - 0 a 7+
+**Domínio:** `0` a `7+`
 
-regra de anonimização - não considerámos essencial codificar o número de livros lidos.
-
+**Regra de anonimização:** 
+- Não considerámos essencial codificar o número de livros lidos.
 
 ## GÉNERO LITERÁRIO FAVORITO:
 
-tipo - texto
+**Tipo:** `texto`
 
-domínio - aberto, permite a pessoa identificar qual o seu género favorito se este náo estiver especificado
+**Domínio:** 
+- aberto, permite a pessoa identificar qual o seu género favorito se este náo estiver especificado
 
-regra de anonimização -    
-			SF -> ficção
-
-		   	C -> científico
-
-		   	P -> policial
-
-		   	F -> fantasia
-
-			R -> romance
-
-			O -> outros
+**Regra de anonimização:**    
+- `SF` Ficção
+- `C` Científico
+- `P` Policial
+- `F` Fantasia
+- `R` Romance
+- `O` Outros
 
 ## LOCALIDADE DE RESIDÊNCIA:
 
-tipo - texto
+**Tipo:** `texto`
 
-domínio - aberto, permite a pessoa identificar qual o local se não especificado
+**Domínio:**
+- aberto, permite a pessoa identificar qual o local se não especificado
 
-regra de anonimização -     
-			O -> Ovar
-
-		    M -> Miramar
-
-		    V -> Vila do Conde
-
+**Regra de anonimização:**
+- `O` Ovar
+- `M` Miramar
+- `A` Aveiro
+- `V` Vila do Conde
+- `F` Furadouro
 
 ## FORMATO DE LEITURA FAVORITO:
 
-tipo - texto
+**Tipo:** `texto`
 
-domínio - papel; digital; ambos;
+**Domínio:** 
+- papel
+- digital
+- ambos
 
-regra de anonimização -     
-			1 -> papel
-
-		    2 -> digital
-
-		    3 -> ambos
-
+### regra de anonimização     
+- papel
+- digital
+- ambos
 
 ## HORAS SEMANAIS DE LEITURA:
 
-tipo - inteiro
+**Tipo:** `inteiro`
 
-domínio - de 0 a 7+
+**Domínio:** de `0` a `7+`
 
-regra de anonimização - não considerámos essencial cpdofocar o número de horas sendo este já um número.
+**Regra de anonimização:** 
+- não considerámos essencial cpdofocar o número de horas sendo este já um número.
 
