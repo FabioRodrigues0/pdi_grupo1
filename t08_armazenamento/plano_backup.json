@@ -1,0 +1,117 @@
+{
+  "sistema": "BiblioPI",
+  "regra": "3-2-1-1-0",
+  "copias": [
+    {
+      "numero": 1,
+      "descricao": "produção",
+      "meio": "SSD e HDD em RAID",
+      "localizacao": "servidor da instituição",
+      "copia_externa": false,
+      "offline_ou_imutavel": false
+    },
+    {
+      "numero": 2,
+      "descricao": "backup em fita",
+      "meio": "fita LTO",
+      "localizacao": "cofre de outro polo da instituição",
+      "copia_externa": true,
+      "offline_ou_imutavel": true
+    },
+    {
+      "numero": 3,
+      "descricao": "backup na cloud",
+      "meio": "cloud de objeto",
+      "localizacao": "região da UE",
+      "copia_externa": true,
+      "offline_ou_imutavel": true
+    }
+  ],
+  "resumo_regra": {
+    "copias": 3,
+    "meios_diferentes": 2,
+    "copias_externas": 2,
+    "copias_offline_ou_imutaveis": 2,
+    "erros_aceites_no_restauro": 0
+  },
+  "teste_restauro": {
+    "periodicidade": "mensal",
+    "erros_aceites": 0,
+    "justificacao": "Todos os meses restaura-se uma parte dos dados para confirmar que os backups funcionam."
+  },
+  "tipos_backup": {
+    "completo": "Copia todos os dados.",
+    "incremental": "Copia só o que mudou desde o último backup (completo ou incremental).",
+    "diferencial": "Copia tudo o que mudou desde o último backup completo; não é usado neste plano.",
+    "justificacao": "Numa biblioteca mudam poucos dados por dia; o incremental faz backups pequenos e rápidos."
+  },
+  "calendario_semanal": {
+    "domingo": {
+      "tipo": "completo",
+      "destino": [
+        "cloud",
+        "fita"
+      ]
+    },
+    "segunda": {
+      "tipo": "incremental",
+      "destino": [
+        "cloud"
+      ]
+    },
+    "terca": {
+      "tipo": "incremental",
+      "destino": [
+        "cloud"
+      ]
+    },
+    "quarta": {
+      "tipo": "incremental",
+      "destino": [
+        "cloud"
+      ]
+    },
+    "quinta": {
+      "tipo": "incremental",
+      "destino": [
+        "cloud"
+      ]
+    },
+    "sexta": {
+      "tipo": "incremental",
+      "destino": [
+        "cloud"
+      ]
+    },
+    "sabado": {
+      "tipo": "incremental",
+      "destino": [
+        "cloud"
+      ]
+    }
+  },
+  "retencao": {
+    "cloud": {
+      "valor": 30,
+      "unidade": "dias",
+      "imutavel": true
+    },
+    "fita": {
+      "valor": 1,
+      "unidade": "anos",
+      "imutavel": false
+    },
+    "dados_pessoais": {
+      "valor": 3,
+      "unidade": "anos",
+      "regra": "Os dados pessoais de quem sai da instituição são apagados ao fim de 3 anos (RGPD)."
+    },
+    "justificacao": "A cloud serve para recuperar ficheiros do dia a dia; a fita é o arquivo e guarda mais tempo estando offline."
+  },
+  "replicacao": {
+    "tipo": "assíncrona",
+    "destino": "servidor de reserva noutro polo da instituição",
+    "objetivo": "disponibilidade",
+    "justificacao": "O servidor de reserva fica longe e a síncrona tornaria o sistema lento; perder poucos minutos numa avaria grave é aceitável numa biblioteca."
+  }
+}

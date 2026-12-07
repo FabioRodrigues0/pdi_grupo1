@@ -61,3 +61,100 @@ Quando a ocupação chega aos 85%, os ficheiros que deixaram de ser consultados 
 - O RAID protege no caso de um disco avariar ou ficar danificado mas não é uma opção valida para backup porque copia imediatamente para todos os discos qualquer alteração como apagar uma pasta ou um ficheiro.
 - **Exemplo:** se um bibliotecário apagar um PDF por engano, ou se um ransomware encriptar os ficheiros, o RAID replica o erro em todos os discos e não permite voltar atrás.
 - Só o backup na (fita e cloud) guarda versões anteriores, que permitem recuperar os dados.
+
+## 3. Sistema de ficheiros
+
+### ext4
+- **Porquê:** os servidores do BiblioPI usam Linux, em que o ext4 é o sistema de ficheiros mais comum neste tipo de projetos; é gratuito, estável e suporta ficheiros e volumes grandes (vídeos e digitalizações).
+- **Metadados:**
+  - **Permissões:** quem pode ler, escrever ou executar cada ficheiro (dono, grupo, outros);
+  - **Dono e grupo:** a que utilizador e grupo pertence o ficheiro;
+  - **Datas:** criação, última modificação e último acesso;
+  - **Tamanho** do ficheiro (bytes);
+  - **Journal (diário):** regista as operações antes de as executar, para recuperar o sistema de ficheiros após um crash ou uma falha de energia, sem corrupção.
+  - **Inode:** estrutura que guarda os metadados de cada ficheiro (dono, permissões, datas, tamanho, localização no disco).
+  - **Atributos alargados:** metadados extra guardados no próprio ficheiro, como o identificador do documento (ex.: DOC-0007), que o liga ao seu registo no catálogo.
+- **Limitação:** os metadados do ext4 descrevem o **ficheiro**, não o **documento** (título, autor, assunto). Esses ficam nos metadados do catálogo (XML/JSON), guardados no SSD.
+
+## 4. Modelos de base de dados
+
+| Modelo | Parte do BiblioPI | Porquê |
+|---|---|---|
+| Relacional | Utilizadores, empréstimos e multas | Dados estruturados, com relações fixas (um utilizador tem vários empréstimos) e integridade garantida por chaves |
+| Documental | Catálogo de documentos | Cada tipo de documento (livro, tese, vídeo) tem campos diferentes; o modelo documental aceita estruturas variáveis|
+| Chave-valor | Sessões dos utilizadores e cache de pesquisas | Acesso muito rápido através de uma chave (ex.: id da sessão permite aceder aos dados da sessão) |
+| Grafo | Relacões entre estudantes, professores e documentos (autoria,citações, documentos relacionados, recomendacão de livros para bibliografia UC)| Excelente para representar entidades e relações complexas. Rápido a seguir relacões,mas lento para outro tipo de tarefas como listar ou somar, que fica para o relacional |
+
+## 5. Esquema relacional
+
+### Utilizador
+
+| Coluna | Tipo | Chave/Restrição | Descrição |
+|---|---|---|---|
+| id_utilizador | inteiro | PK | Identificador do utilizador |
+| nome | texto | NOT NULL | Nome completo, para identificar o utilizador |
+| email | texto | NOT NULL, UNIQUE | Email institucional da faculdade |
+| perfil | texto | NOT NULL, valores: estudante, docente | Perfil do utilizador |
+
+### Documento
+
+| Coluna | Tipo | Chave/Restrição | Descrição |
+|---|---|---|---|
+| id_documento | texto (DOC-XXXX) | PK | Identificador do documento |
+| titulo | texto | NOT NULL | Título do documento |
+| tipo_documento | texto | NOT NULL, valores: livro, artigo, tese, relatório, conjunto de dados, multimédia | Tipo de documento |
+| categoria | texto | NOT NULL, valores: geral, reserva, rara | Categoria do documento (regras da T2) |
+
+### Emprestimo
+
+| Coluna | Tipo | Chave/Restrição | Descrição |
+|---|---|---|---|
+| id_emprestimo | inteiro | PK | Identificador do empréstimo |
+| id_utilizador | inteiro | FK: Utilizador, NOT NULL | Quem requisitou |
+| id_documento | texto (DOC-XXXX) | FK: Documento, NOT NULL | O que foi requisitado |
+| data_inicio | data | NOT NULL | Dia da requisição |
+| data_fim_prevista | data | NOT NULL | Data limite (15, 60 ou 3 dias) |
+| data_devolucao | data | | Vazia enquanto não for devolvido |
+
+### Multa
+
+| Coluna | Tipo | Chave/Restrição | Descrição |
+|---|---|---|---|
+| id_multa | inteiro | PK | Identificador da multa |
+| id_emprestimo | inteiro | FK: Emprestimo, NOT NULL | Empréstimo em atraso |
+| dias_atraso | inteiro | NOT NULL | Dias de atraso na devolução |
+| valor | decimal | NOT NULL | Valor a pagar: (dias_atraso − 2) × 0,50 € (regra R3, primeiros 2 dias não são cotabilizados com penalizacão) |
+| paga | booleano | NOT NULL | Indica se a multa já foi paga |
+
+### Consultas
+
+**Consulta 1 - Empréstimos em atraso**
+- **Objetivo:** saber que livros estão por devolver depois do prazo.
+- **Tabelas:** Emprestimo, Utilizador, Documento.
+- **Condição:** data_devolucao vazia E data_fim_prevista anterior a hoje.
+- **Resultado:** nome do utilizador, título do documento e data_fim_prevista, ordenados pela data mais antiga.
+
+**Consulta 2 - Multa**
+- **Objetivo:** Apurar o valor da multa do utilizador
+- **Tabelas:** Emprestimo, Utilizador, Multa
+- **Condição:** paga = falso E id_utilizador igual ao do utilizador pesquisado.
+- **Resultado:** título do documento, dias_atraso e valor de cada multa, e a soma total a pagar.
+
+**C3 — Obras de reserva emprestadas neste momento**
+- **Objetivo:** saber que obras da bibliografia das UC estão fora da biblioteca.
+- **Tabelas:** Emprestimo, Documento, Utilizador.
+- **Condição:** categoria = "reserva" E data_devolucao vazia.
+- **Resultado:** título do documento, nome do utilizador e data_fim_prevista, ordenados pela data mais próxima.
+
+## Referências
+
+- Amazon Web Services. (s.d.). *O que é armazenamento de objetos?* https://aws.amazon.com/pt/what-is/object-storage/ (consultado em 07/12/2026) 
+- Comité Europeu para a Proteção de Dados. (s.d.). *Princípios básicos*. https://www.edpb.europa.eu/topics/key-gdpr-concepts/basic-principles_pt (consultado em 07/12/2026)
+- Dell Technologies. (s.d.). *PowerEdge: What are the different RAID levels and their specifications*. https://www.dell.com/support/kbdoc/en-us/000128635 (consultado em 07/12/2026)
+- Google Cloud. (s.d.). *Armazenamento de objetos x armazenamento em blocos x armazenamento de arquivos*. https://cloud.google.com/discover/object-vs-block-vs-file-storage?hl=pt-BR (consultado em 07/12/2026) 
+- Lei n.º 58/2019, de 8 de agosto. Assegura a execução, na ordem jurídica nacional, do Regulamento (UE) 2016/679. *Diário da República*. https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982 
+- Seagate. (s.d.). *Níveis de RAID*. https://www.seagate.com/pt/pt/manuals/software/raid-manager/raid-levels/ (consultado em 07/12/2026)
+- TechTarget. (s.d.). *How the 3-2-1-1-0 backup rule reflects modern needs*. https://www.techtarget.com/searchDataBackup/tip/How-the-3-2-1-1-0-backup-rule-reflects-modern-needs (consultado em 07/12/2026)
+- Teixeira, H. (2026). *Aula 3 – Armazenamento e Recuperação* [Diapositivos]. ISPGAYA.
+- Teixeira, H. (2026). *Aula 3 – Exercício 1: Conceção de uma infraestrutura de armazenamento e gestão da informação* [Enunciado e resolução]. ISPGAYA.
+- Veeam. (s.d.). *O que é a regra 3-2-1 de backup?* https://www.veeam.com/blog/pt/321-backup-rule.html (consultado em 07/12/2026)
