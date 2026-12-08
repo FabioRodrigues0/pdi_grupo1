@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://ispgaya.pt/pi/bibliopi"
+           xmlns:tns="http://ispgaya.pt/pi/bibliopi"
+           xmlns:dc="http://purl.org/dc/elements/1.1/"
+           xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+           elementFormDefault="qualified">
+
+  <!-- Importação dos outros dois namespaces -->
+  <xs:import namespace="http://purl.org/dc/elements/1.1/" schemaLocation="dc_subset.xsd"/>
+  <xs:import namespace="http://ispgaya.pt/pi/bibliopi/adm" schemaLocation="adm.xsd"/>
+
+  <!-- 1. Tipos Simples Nomeados -->
+
+  <!-- Pattern 1: ID (ex: D-01) + whiteSpace -->
+  <xs:simpleType name="IdType">
+    <xs:restriction base="xs:string">
+      <xs:whiteSpace value="collapse"/>
+      <xs:pattern value="D-[0-9]{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Pattern 2: ISBN-13 -->
+  <xs:simpleType name="IsbnType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="97[89]-[0-9]{3}-[0-9]{3}-[0-9]{3}-[0-9]"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Pattern 3: DOI -->
+  <xs:simpleType name="DoiType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="10\.[0-9]{4}/[a-z0-9.]+"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Pattern 4: CDU -->
+  <xs:simpleType name="CduType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{3}(\.[0-9]{1,2})?"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Enumeration: tipos de documento -->
+  <xs:simpleType name="TipoDocType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="livro"/>
+      <xs:enumeration value="artigo"/>
+      <xs:enumeration value="tese"/>
+      <xs:enumeration value="relatorio"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- minInclusive / maxInclusive: ano -->
+  <xs:simpleType name="AnoType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1950"/>
+      <xs:maxInclusive value="2026"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- minLength / maxLength / whiteSpace: texto curto -->
+  <xs:simpleType name="TextoType">
+    <xs:restriction base="xs:string">
+      <xs:whiteSpace value="collapse"/>
+      <xs:minLength value="2"/>
+      <xs:maxLength value="120"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- totalDigits / fractionDigits: nota (0.00 a 20.00) -->
+  <xs:simpleType name="NotaType">
+    <xs:restriction base="xs:decimal">
+      <xs:totalDigits value="4"/>
+      <xs:fractionDigits value="2"/>
+      <xs:minInclusive value="0.00"/>
+      <xs:maxInclusive value="20.00"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- 2. Tipos Complexos Nomeados -->
+
+  <xs:complexType name="MetadadosType">
+    <xs:sequence>
+      <xs:element ref="dc:title"/>
+      <xs:element ref="dc:creator" minOccurs="1" maxOccurs="unbounded"/>
+      <xs:element ref="dc:subject"/>
+      <xs:element ref="dc:description"/>
+      <xs:element ref="dc:date"/>
+      <xs:element ref="dc:language"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="LivroType">
+    <xs:sequence>
+      <xs:element name="isbn" type="tns:IsbnType"/>
+      <xs:element name="editora" type="tns:TextoType"/>
+      <xs:element name="cdu" type="tns:CduType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ArtigoType">
+    <xs:sequence>
+      <xs:element name="doi" type="tns:DoiType"/>
+      <xs:element name="revista" type="tns:TextoType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="TeseType">
+    <xs:sequence>
+      <xs:element name="grau" type="tns:TextoType"/>
+      <xs:element name="ano" type="tns:AnoType"/>
+      <xs:element name="nota" type="tns:NotaType" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="RelatorioType">
+    <xs:sequence>
+      <xs:element name="entidade" type="tns:TextoType"/>
+      <xs:element name="ano" type="tns:AnoType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="RelacaoType">
+    <xs:simpleContent>
+      <xs:extension base="tns:TextoType">
+        <xs:attribute name="destino" type="tns:IdType" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="DocumentoType">
+    <xs:sequence>
+      <xs:element name="metadados" type="tns:MetadadosType"/>
+      <xs:choice>
+        <xs:element name="livro" type="tns:LivroType"/>
+        <xs:element name="artigo" type="tns:ArtigoType"/>
+        <xs:element name="tese" type="tns:TeseType"/>
+        <xs:element name="relatorio" type="tns:RelatorioType"/>
+      </xs:choice>
+      <xs:element name="relacao" type="tns:RelacaoType" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element ref="adm:registo"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="tns:IdType" use="required"/>
+    <xs:attribute name="tipo" type="tns:TipoDocType" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="CatalogoType">
+    <xs:sequence>
+      <xs:element name="documento" type="tns:DocumentoType" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="versao" type="xs:string" use="required" fixed="1.0"/>
+    <xs:attribute name="tema" type="tns:TextoType" use="optional" default="Desporto"/>
+  </xs:complexType>
+
+  <!-- Raiz com key e keyref -->
+  <xs:element name="catalogo" type="tns:CatalogoType">
+    <xs:key name="pkDoc">
+      <xs:selector xpath="tns:documento"/>
+      <xs:field xpath="@id"/>
+    </xs:key>
+    <xs:keyref name="fkRelacao" refer="tns:pkDoc">
+      <xs:selector xpath="tns:documento/tns:relacao"/>
+      <xs:field xpath="@destino"/>
+    </xs:keyref>
+  </xs:element>
+
+</xs:schema>

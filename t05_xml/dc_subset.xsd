@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://purl.org/dc/elements/1.1/"
+           xmlns:dc="http://purl.org/dc/elements/1.1/"
+           elementFormDefault="qualified">
+
+  <!-- Idiomas permitidos -->
+  <xs:simpleType name="IdiomaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="pt"/>
+      <xs:enumeration value="en"/>
+      <xs:enumeration value="es"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Texto curto com minLength, maxLength e whiteSpace -->
+  <xs:simpleType name="TextoDCType">
+    <xs:restriction base="xs:string">
+      <xs:whiteSpace value="collapse"/>
+      <xs:minLength value="2"/>
+      <xs:maxLength value="120"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- simpleContent / extension: <dc:title lingua="pt"> -->
+  <xs:complexType name="TitleType">
+    <xs:simpleContent>
+      <xs:extension base="dc:TextoDCType">
+        <xs:attribute name="lingua" type="dc:IdiomaType" use="optional" default="pt"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- mixed="true": texto com termos marcados -->
+  <xs:complexType name="DescriptionType" mixed="true">
+    <xs:sequence>
+      <xs:element name="termo" type="dc:TextoDCType" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:element name="title" type="dc:TitleType"/>
+  <xs:element name="creator" type="dc:TextoDCType"/>
+  <xs:element name="subject" type="dc:TextoDCType"/>
+  <xs:element name="description" type="dc:DescriptionType"/>
+  <xs:element name="date" type="xs:date"/>
+  <xs:element name="language" type="dc:IdiomaType"/>
+
+</xs:schema>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://ispgaya.pt/pi/bibliopi/adm"
+           xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+           elementFormDefault="qualified">
+
+  <!-- Estado do documento no repositório -->
+  <xs:simpleType name="EstadoType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="aprovado"/>
+      <xs:enumeration value="pendente"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Metadados administrativos simples -->
+  <xs:complexType name="RegistoType">
+    <xs:sequence>
+      <xs:element name="data" type="xs:date"/>
+      <xs:element name="estado" type="adm:EstadoType"/>
+    </xs:sequence>
+    <xs:attribute name="curador" type="xs:string" use="required"/>
+    <xs:attribute name="publico" type="xs:boolean" use="optional" default="true"/>
+    <xs:attribute name="repositorio" type="xs:string" use="optional" fixed="BiblioPI"/>
+  </xs:complexType>
+
+  <xs:element name="registo" type="adm:RegistoType"/>
+
+</xs:schema>

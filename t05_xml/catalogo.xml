@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Catálogo BiblioPI - Subtema: Desporto (20 documentos de 4 tipos)
+  Namespaces: omissão (bibliopi), dc (Dublin Core), adm (administrativo)
+-->
+<catalogo xmlns="http://ispgaya.pt/pi/bibliopi"
+          xmlns:dc="http://purl.org/dc/elements/1.1/"
+          xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://ispgaya.pt/pi/bibliopi catalogo.xsd"
+          versao="1.0"
+          tema="Desporto">
+
+  <!-- 5 Livros -->
+  <documento id="D-01" tipo="livro">
+    <metadados>
+      <dc:title lingua="pt">Treino no Futebol</dc:title>
+      <dc:creator>Jorge Castelo</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Livro sobre <dc:termo>treino físico</dc:termo> e tática.</dc:description>
+      <dc:date>2023-05-10</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <livro>
+      <isbn>978-989-752-001-1</isbn>
+      <editora>Visão e Contextos</editora>
+      <cdu>796.33</cdu>
+    </livro>
+    <adm:registo curador="Mafalda" publico="true" repositorio="BiblioPI">
+      <adm:data>2024-02-01</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-02" tipo="livro">
+    <metadados>
+      <dc:title lingua="en">Sports Biomechanics</dc:title>
+      <dc:creator>Duarte Mendes</dc:creator>
+      <dc:subject>Biomecânica</dc:subject>
+      <dc:description>Estudo sobre <dc:termo>movimento humano</dc:termo> no desporto.</dc:description>
+      <dc:date>2022-09-14</dc:date>
+      <dc:language>en</dc:language>
+    </metadados>
+    <livro>
+      <isbn>978-989-752-002-8</isbn>
+      <editora>Human Kinetics</editora>
+      <cdu>612.76</cdu>
+    </livro>
+    <relacao destino="D-01">Complementa o treino físico</relacao>
+    <adm:registo curador="Diogo">
+      <adm:data>2024-02-10</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-03" tipo="livro">
+    <metadados>
+      <dc:title>Fisiologia do Exercício</dc:title>
+      <dc:creator>Rui Silva</dc:creator>
+      <dc:subject>Fisiologia</dc:subject>
+      <dc:description>Explica o esforço <dc:termo>cardiovascular</dc:termo> em atletas.</dc:description>
+      <dc:date>2021-04-20</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <livro>
+      <isbn>978-972-722-003-5</isbn>
+      <editora>Lidel</editora>
+      <cdu>612.01</cdu>
+    </livro>
+    <adm:registo curador="Mafalda">
+      <adm:data>2023-03-15</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-04" tipo="livro">
+    <metadados>
+      <dc:title>Psicologia do Desporto</dc:title>
+      <dc:creator>Gonçalo Ribeiro</dc:creator>
+      <dc:subject>Psicologia</dc:subject>
+      <dc:description>Manual sobre <dc:termo>motivação</dc:termo> e concentração.</dc:description>
+      <dc:date>2023-11-02</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <livro>
+      <isbn>978-989-752-004-2</isbn>
+      <editora>Prime Books</editora>
+      <cdu>796.01</cdu>
+    </livro>
+    <adm:registo curador="Inês">
+      <adm:data>2024-01-22</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-05" tipo="livro">
+    <metadados>
+      <dc:title>Gestão de Clubes</dc:title>
+      <dc:creator>Ana Martins</dc:creator>
+      <dc:subject>Gestão</dc:subject>
+      <dc:description>Organização de <dc:termo>eventos desportivos</dc:termo> locais.</dc:description>
+      <dc:date>2024-01-18</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <livro>
+      <isbn>978-972-004-005-9</isbn>
+      <editora>Porto Editora</editora>
+      <cdu>796.06</cdu>
+    </livro>
+    <adm:registo curador="Diogo">
+      <adm:data>2024-04-09</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- 5 Artigos -->
+  <documento id="D-06" tipo="artigo">
+    <metadados>
+      <dc:title lingua="en">Sprint Load in Football</dc:title>
+      <dc:creator>Catarina Lopes</dc:creator>
+      <dc:creator>André Magalhães</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Medição de <dc:termo>sprint</dc:termo> com GPS em jogos.</dc:description>
+      <dc:date>2025-02-12</dc:date>
+      <dc:language>en</dc:language>
+    </metadados>
+    <artigo>
+      <doi>10.1080/futebol2025.01</doi>
+      <revista>Journal of Sports Sciences</revista>
+    </artigo>
+    <relacao destino="D-01">Usa conceitos de treino</relacao>
+    <adm:registo curador="Inês">
+      <adm:data>2025-03-01</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-07" tipo="artigo">
+    <metadados>
+      <dc:title lingua="en">Knee Injury Prevention</dc:title>
+      <dc:creator>Pedro Queirós</dc:creator>
+      <dc:subject>Andebol</dc:subject>
+      <dc:description>Exercícios para prevenir <dc:termo>lesões no joelho</dc:termo>.</dc:description>
+      <dc:date>2024-10-03</dc:date>
+      <dc:language>en</dc:language>
+    </metadados>
+    <artigo>
+      <doi>10.1136/andebol2024.02</doi>
+      <revista>Sports Medicine Journal</revista>
+    </artigo>
+    <relacao destino="D-02">Aplica biomecânica</relacao>
+    <adm:registo curador="Mafalda">
+      <adm:data>2024-10-20</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-08" tipo="artigo">
+    <metadados>
+      <dc:title>Recuperação em Triatlo</dc:title>
+      <dc:creator>Joana Pinto</dc:creator>
+      <dc:subject>Triatlo</dc:subject>
+      <dc:description>Controlo da <dc:termo>frequência cardíaca</dc:termo> matinal.</dc:description>
+      <dc:date>2024-07-22</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <artigo>
+      <doi>10.1007/triatlo2024.03</doi>
+      <revista>Applied Physiology</revista>
+    </artigo>
+    <relacao destino="D-03">Baseado em fisiologia</relacao>
+    <adm:registo curador="Diogo">
+      <adm:data>2024-08-14</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-09" tipo="artigo">
+    <metadados>
+      <dc:title lingua="en">Hydration in Marathon</dc:title>
+      <dc:creator>Nuno Rodrigues</dc:creator>
+      <dc:subject>Atletismo</dc:subject>
+      <dc:description>Estratégias de <dc:termo>hidratação</dc:termo> na maratona.</dc:description>
+      <dc:date>2025-01-15</dc:date>
+      <dc:language>en</dc:language>
+    </metadados>
+    <artigo>
+      <doi>10.1123/maratona2025.04</doi>
+      <revista>Sport Nutrition</revista>
+    </artigo>
+    <adm:registo curador="Inês">
+      <adm:data>2025-02-02</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-10" tipo="artigo">
+    <metadados>
+      <dc:title lingua="es">Pases en Balonmano</dc:title>
+      <dc:creator>Lucas Serrano</dc:creator>
+      <dc:subject>Andebol</dc:subject>
+      <dc:description>Análise de <dc:termo>eficácia ofensiva</dc:termo> por passe.</dc:description>
+      <dc:date>2025-09-08</dc:date>
+      <dc:language>es</dc:language>
+    </metadados>
+    <artigo>
+      <doi>10.1016/balonmano2025.05</doi>
+      <revista>Human Movement</revista>
+    </artigo>
+    <adm:registo curador="Diogo">
+      <adm:data>2025-09-29</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- 5 Teses -->
+  <documento id="D-11" tipo="tese">
+    <metadados>
+      <dc:title>Fadiga em Futebolistas</dc:title>
+      <dc:creator>Filipe Moreira</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Avaliação do <dc:termo>salto vertical</dc:termo> após jogo.</dc:description>
+      <dc:date>2025-07-14</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <tese>
+      <grau>Mestrado</grau>
+      <ano>2025</ano>
+      <nota>18.50</nota>
+    </tese>
+    <relacao destino="D-06">Ligado à carga de sprint</relacao>
+    <adm:registo curador="Mafalda">
+      <adm:data>2025-07-30</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-12" tipo="tese">
+    <metadados>
+      <dc:title>Força na Natação Pura</dc:title>
+      <dc:creator>Cláudia Barbosa</dc:creator>
+      <dc:subject>Natação</dc:subject>
+      <dc:description>Medição da força na <dc:termo>braçada de crol</dc:termo>.</dc:description>
+      <dc:date>2024-11-25</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <tese>
+      <grau>Doutoramento</grau>
+      <ano>2024</ano>
+      <nota>19.00</nota>
+    </tese>
+    <adm:registo curador="Inês">
+      <adm:data>2024-12-10</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-13" tipo="tese">
+    <metadados>
+      <dc:title>Sono no Basquetebol</dc:title>
+      <dc:creator>Bruno Cardoso</dc:creator>
+      <dc:subject>Basquetebol</dc:subject>
+      <dc:description>Relação entre <dc:termo>sono</dc:termo> e rendimento desportivo.</dc:description>
+      <dc:date>2025-06-28</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <tese>
+      <grau>Licenciatura</grau>
+      <ano>2025</ano>
+      <nota>17.00</nota>
+    </tese>
+    <adm:registo curador="Mafalda">
+      <adm:data>2025-07-08</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-14" tipo="tese">
+    <metadados>
+      <dc:title lingua="en">Sprint Injury Risk</dc:title>
+      <dc:creator>Sara Monteiro</dc:creator>
+      <dc:subject>Atletismo</dc:subject>
+      <dc:description>Risco de lesão nos <dc:termo>isquiotibiais</dc:termo>.</dc:description>
+      <dc:date>2026-03-11</dc:date>
+      <dc:language>en</dc:language>
+    </metadados>
+    <tese>
+      <grau>Mestrado</grau>
+      <ano>2026</ano>
+    </tese>
+    <adm:registo curador="Inês" publico="false">
+      <adm:data>2026-03-20</adm:data>
+      <adm:estado>pendente</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-15" tipo="tese">
+    <metadados>
+      <dc:title>Força no Voleibol</dc:title>
+      <dc:creator>Tiago Nogueira</dc:creator>
+      <dc:subject>Voleibol</dc:subject>
+      <dc:description>Treino <dc:termo>pliométrico</dc:termo> para salto no bloco.</dc:description>
+      <dc:date>2023-07-19</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <tese>
+      <grau>Licenciatura</grau>
+      <ano>2023</ano>
+      <nota>16.50</nota>
+    </tese>
+    <adm:registo curador="Diogo">
+      <adm:data>2023-08-01</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- 5 Relatórios -->
+  <documento id="D-16" tipo="relatorio">
+    <metadados>
+      <dc:title>Exames Médico-Desportivos</dc:title>
+      <dc:creator>Gabinete de Desporto</dc:creator>
+      <dc:subject>Medicina Desportiva</dc:subject>
+      <dc:description>Regras de <dc:termo>exame médico</dc:termo> anual para atletas.</dc:description>
+      <dc:date>2025-10-01</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>ISPGAYA</entidade>
+      <ano>2025</ano>
+    </relatorio>
+    <adm:registo curador="Diogo">
+      <adm:data>2025-10-05</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-17" tipo="relatorio">
+    <metadados>
+      <dc:title>Inspeção a Relvados</dc:title>
+      <dc:creator>Laboratório Desportivo</dc:creator>
+      <dc:subject>Instalações</dc:subject>
+      <dc:description>Testes de <dc:termo>absorção de impacto</dc:termo> em campos.</dc:description>
+      <dc:date>2025-04-18</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>FPF</entidade>
+      <ano>2025</ano>
+    </relatorio>
+    <adm:registo curador="Mafalda">
+      <adm:data>2025-04-22</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-18" tipo="relatorio">
+    <metadados>
+      <dc:title lingua="en">Concussion Guide</dc:title>
+      <dc:creator>Comissão de Rugby</dc:creator>
+      <dc:subject>Rugby</dc:subject>
+      <dc:description>Guia de retorno após <dc:termo>concussão</dc:termo>.</dc:description>
+      <dc:date>2024-12-03</dc:date>
+      <dc:language>en</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>Federação de Rugby</entidade>
+      <ano>2024</ano>
+    </relatorio>
+    <relacao destino="D-16">Completa a norma médica</relacao>
+    <adm:registo curador="Inês">
+      <adm:data>2024-12-12</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-19" tipo="relatorio">
+    <metadados>
+      <dc:title>Desporto Universitário 2025</dc:title>
+      <dc:creator>Associação Académica</dc:creator>
+      <dc:subject>Desporto Escolar</dc:subject>
+      <dc:description>Resultados nos <dc:termo>campeonatos universitários</dc:termo>.</dc:description>
+      <dc:date>2025-11-20</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>ISPGAYA</entidade>
+      <ano>2025</ano>
+    </relatorio>
+    <adm:registo curador="Mafalda">
+      <adm:data>2025-11-25</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <documento id="D-20" tipo="relatorio">
+    <metadados>
+      <dc:title>Controlo Antidopagem</dc:title>
+      <dc:creator>Autoridade Antidopagem</dc:creator>
+      <dc:subject>Ética Desportiva</dc:subject>
+      <dc:description>Normas do <dc:termo>passaporte biológico</dc:termo> desportivo.</dc:description>
+      <dc:date>2026-01-10</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>ADoP Portugal</entidade>
+      <ano>2026</ano>
+    </relatorio>
+    <adm:registo curador="Diogo">
+      <adm:data>2026-01-15</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+</catalogo>
