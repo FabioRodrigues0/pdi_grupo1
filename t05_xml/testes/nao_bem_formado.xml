@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ficheiro com 3 erros de bem-formação -->
+<catalogo xmlns="http://ispgaya.pt/pi/bibliopi"
+          xmlns:dc="http://purl.org/dc/elements/1.1/"
+          xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+          versao="1.0">
+
+  <!-- Erro 1: atributo sem aspas -->
+  <documento id=D-01 tipo="livro">
+    <metadados>
+      <!-- Erro 2: etiqueta de fecho errada -->
+      <dc:title>Treino no Futebol</dc:titulo>
+      <!-- Erro 3: '&' não escapado -->
+      <dc:creator>Jorge & Beatriz</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Livro de futebol.</dc:description>
+      <dc:date>2023-05-10</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <livro>
+      <isbn>978-989-752-001-1</isbn>
+      <editora>Visão e Contextos</editora>
+      <cdu>796.33</cdu>
+    </livro>
+    <adm:registo curador="Mafalda">
+      <adm:data>2024-02-01</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+</catalogo>
