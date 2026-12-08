@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ficheiro bem formado mas com 6 erros de validade XSD distintos -->
+<catalogo xmlns="http://ispgaya.pt/pi/bibliopi"
+          xmlns:dc="http://purl.org/dc/elements/1.1/"
+          xmlns:adm="http://ispgaya.pt/pi/bibliopi/adm"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://ispgaya.pt/pi/bibliopi ../catalogo.xsd"
+          versao="1.0">
+
+  <!-- Erro 1: pattern inválido no ISBN -->
+  <documento id="D-01" tipo="livro">
+    <metadados>
+      <dc:title>Treino no Futebol</dc:title>
+      <dc:creator>Jorge Castelo</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Livro de futebol.</dc:description>
+      <dc:date>2023-05-10</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <livro>
+      <isbn>123-ERRADO</isbn>
+      <editora>Visão</editora>
+      <cdu>796.33</cdu>
+    </livro>
+    <adm:registo curador="Mafalda">
+      <adm:data>2024-02-01</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- Erro 2: enumeration inválida em dc:language -->
+  <documento id="D-02" tipo="artigo">
+    <metadados>
+      <dc:title lingua="en">Sprint Load</dc:title>
+      <dc:creator>Catarina Lopes</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Artigo de velocidade.</dc:description>
+      <dc:date>2025-02-12</dc:date>
+      <dc:language>zz</dc:language>
+    </metadados>
+    <artigo>
+      <doi>10.1080/futebol2025.01</doi>
+      <revista>Sports Sciences</revista>
+    </artigo>
+    <adm:registo curador="Inês">
+      <adm:data>2025-03-01</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- Erro 3: minInclusive violado em ano (1890 < 1950) -->
+  <documento id="D-03" tipo="tese">
+    <metadados>
+      <dc:title>Fadiga em Juniores</dc:title>
+      <dc:creator>Filipe Moreira</dc:creator>
+      <dc:subject>Futebol</dc:subject>
+      <dc:description>Tese de mestrado.</dc:description>
+      <dc:date>2025-07-14</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <tese>
+      <grau>Mestrado</grau>
+      <ano>1890</ano>
+      <nota>18.50</nota>
+    </tese>
+    <adm:registo curador="Mafalda">
+      <adm:data>2025-07-30</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- Erro 4: fractionDigits violado em nota (3 casas decimais) -->
+  <documento id="D-04" tipo="tese">
+    <metadados>
+      <dc:title>Natação Pura</dc:title>
+      <dc:creator>Cláudia Barbosa</dc:creator>
+      <dc:subject>Natação</dc:subject>
+      <dc:description>Tese de doutoramento.</dc:description>
+      <dc:date>2024-11-25</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <tese>
+      <grau>Doutoramento</grau>
+      <ano>2024</ano>
+      <nota>18.555</nota>
+    </tese>
+    <adm:registo curador="Inês">
+      <adm:data>2024-12-10</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- Erro 5: minLength violado em dc:creator (1 carácter) -->
+  <documento id="D-05" tipo="relatorio">
+    <metadados>
+      <dc:title>Exames Médicos</dc:title>
+      <dc:creator>A</dc:creator>
+      <dc:subject>Medicina</dc:subject>
+      <dc:description>Norma médica.</dc:description>
+      <dc:date>2025-10-01</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>ISPGAYA</entidade>
+      <ano>2025</ano>
+    </relatorio>
+    <adm:registo curador="Diogo">
+      <adm:data>2025-10-05</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+  <!-- Erro 6: keyref violado (destino D-99 não existe) -->
+  <documento id="D-06" tipo="relatorio">
+    <metadados>
+      <dc:title>Desporto Escolar</dc:title>
+      <dc:creator>Associação Académica</dc:creator>
+      <dc:subject>Desporto</dc:subject>
+      <dc:description>Relatório anual.</dc:description>
+      <dc:date>2025-11-20</dc:date>
+      <dc:language>pt</dc:language>
+    </metadados>
+    <relatorio>
+      <entidade>ISPGAYA</entidade>
+      <ano>2025</ano>
+    </relatorio>
+    <relacao destino="D-99">Referência inexistente</relacao>
+    <adm:registo curador="Mafalda">
+      <adm:data>2025-11-25</adm:data>
+      <adm:estado>aprovado</adm:estado>
+    </adm:registo>
+  </documento>
+
+</catalogo>
