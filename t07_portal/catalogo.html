@@ -1,66 +1,204 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-    <title>Catalogo BiblioPI</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo da BiblioPI, biblioteca de desporto: livros, artigos, teses e relatórios.">
+  <title>Catalogo BiblioPI</title>
 
 </head>
+
 <body>
-    <header>
-        <h1>Catalogo BiblioPI</h1>
-    </header>
-    <main>
-        <nav>
-            <ul>
-                <a href="./index.html"><li>Index</li></a>
-                <a href="#"><li>Catalogo</li></a>
-                <a href="./requisicao.html"><li>Requisição</li></a>
-            </ul>
-        </nav>
-        <aside>
-            <h2>Tabela de Catalogo</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Título</th>
-                        <th>Tipo</th>
-                        <th>Ano</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><a href="livro.html">Futebol: técnica e tática</a></td>
-                        <td>Livro</td>
-                        <td>2019</td>
-                    </tr>
-                    <tr>
-                        <td><a href="artigo.html">Preparação física no basquetebol universitário</a></td>
-                        <td>Artigo</td>
-                        <td>2022</td>
-                    </tr>
-                    <tr>
-                        <td><a href="tese.html">A prova de 400 metros: treino e recuperação</a></td>
-                        <td>Tese</td>
-                        <td>2024</td>
-                    </tr>
-                    <tr>
-                        <td><a href="dataset.html">Resultados de torneios de golfe, 2020–2024</a></td>
-                        <td>Conjunto de dados</td>
-                        <td>2025</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <td colspan="3">4 documentos</td>
-                    </tr>
-                </tfoot>
-            </table>
-        </aside>
-    </main>
-    <footer>
-        <p>footer</p>
-    </footer>
+  <header>
+    <h1>Catalogo BiblioPI</h1>
+  </header>
+  <main>
+    <nav>
+      <ul>
+        <li>
+          <a href="./index.html">
+            Index
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            Catalogo
+          </a>
+        </li>
+        <li>
+          <a href="./requisicao.html">
+            Requisição
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <aside>
+      <h2>Tabela de Catalogo</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Tipo</th>
+            <th>Ano</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>D-01</td>
+            <td><a href="documentos/doc-livro.html">Treino no Futebol</a></td>
+            <td>Jorge Castelo</td>
+            <td>Livro</td>
+            <td>2023</td>
+          </tr>
+          <tr>
+            <td>D-02</td>
+            <td><span lang="en">Sports Biomechanics</span></td>
+            <td>Duarte Mendes</td>
+            <td>Livro</td>
+            <td>2022</td>
+          </tr>
+          <tr>
+            <td>D-03</td>
+            <td>Fisiologia do Exercício</td>
+            <td>Rui Silva</td>
+            <td>Livro</td>
+            <td>2021</td>
+          </tr>
+          <tr>
+            <td>D-04</td>
+            <td>Psicologia do Desporto</td>
+            <td>Gonçalo Ribeiro</td>
+            <td>Livro</td>
+            <td>2023</td>
+          </tr>
+          <tr>
+            <td>D-05</td>
+            <td>Gestão de Clubes</td>
+            <td>Ana Martins</td>
+            <td>Livro</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>D-06</td>
+            <td><a href="documentos/doc-artigo.html"><span lang="en">Sprint Load in Football</span></a></td>
+            <td>Catarina Lopes, André Magalhães</td>
+            <td>Artigo</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-07</td>
+            <td><span lang="en">Knee Injury Prevention</span></td>
+            <td>Pedro Queirós</td>
+            <td>Artigo</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>D-08</td>
+            <td>Recuperação em Triatlo</td>
+            <td>Joana Pinto</td>
+            <td>Artigo</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>D-09</td>
+            <td><span lang="en">Hydration in Marathon</span></td>
+            <td>Nuno Rodrigues</td>
+            <td>Artigo</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-10</td>
+            <td><span lang="es">Pases en Balonmano</span></td>
+            <td>Lucas Serrano</td>
+            <td>Artigo</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-11</td>
+            <td><a href="documentos/doc-tese.html">Fadiga em Futebolistas</a></td>
+            <td>Filipe Moreira</td>
+            <td>Tese</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-12</td>
+            <td>Força na Natação Pura</td>
+            <td>Cláudia Barbosa</td>
+            <td>Tese</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>D-13</td>
+            <td>Sono no Basquetebol</td>
+            <td>Bruno Cardoso</td>
+            <td>Tese</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-14</td>
+            <td><span lang="en">Sprint Injury Risk</span></td>
+            <td>Sara Monteiro</td>
+            <td>Tese</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>D-15</td>
+            <td>Força no Voleibol</td>
+            <td>Tiago Nogueira</td>
+            <td>Tese</td>
+            <td>2023</td>
+          </tr>
+          <tr>
+            <td>D-16</td>
+            <td>Exames Médico-Desportivos</td>
+            <td>Gabinete de Desporto</td>
+            <td>Relatório</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-17</td>
+            <td>Inspeção a Relvados</td>
+            <td>Laboratório Desportivo</td>
+            <td>Relatório</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-18</td>
+            <td><span lang="en">Concussion Guide</span></td>
+            <td>Comissão de Rugby</td>
+            <td>Relatório</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>D-19</td>
+            <td>Desporto Universitário 2025</td>
+            <td>Associação Académica</td>
+            <td>Relatório</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>D-20</td>
+            <td>Controlo Antidopagem</td>
+            <td>Autoridade Antidopagem</td>
+            <td>Relatório</td>
+            <td>2026</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">20 documentos</td>
+          </tr>
+        </tfoot>
+      </table>
+    </aside>
+  </main>
+  <footer>
+    <p>BiblioPI — biblioteca de desporto</p>
+    <address>Grupo 9, Ispgaya</address>
+  </footer>
 </body>
+
 </html>
