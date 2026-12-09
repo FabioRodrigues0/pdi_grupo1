@@ -72,3 +72,5 @@ como fizemos o inquérito no google forms, não são recolhidos nomes nem emails
 **Regra de anonimização:** 
 - não considerámos essencial cpdofocar o número de horas sendo este já um número.
 
+### REGISTOS PROBLEMÁTICOS
+- dois registos que foram problema foram no campo do género literário favorito e da localidade. Esses campos estão em aberto o que abriu as portas a diversas respostas. Uma solução seria colocar opções fechadas colocandi como "outra" as opções que não forem mais comuns.
