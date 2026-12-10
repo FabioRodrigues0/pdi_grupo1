@@ -1,0 +1,687 @@
+{
+  "metainformacao": {
+    "schema_version": "1.0",
+    "gerado_em": "2026-12-10T10:54:14Z",
+    "origem": "http://ispgaya.pt/pi/bibliopi",
+    "confidencialidade": "publico",
+    "contacto": "biblioteca@ispgaya.pt",
+    "versao_catalogo": "1.0",
+    "tema": "Desporto"
+  },
+  "documentos": [
+    {
+      "id": "D-01",
+      "tipo": "livro",
+      "metadados": {
+        "titulo": {
+          "texto": "Treino no Futebol",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Jorge Castelo"
+        ],
+        "assunto": "Futebol",
+        "descricao": "Livro sobre treino físico e tática.",
+        "termos": [
+          "treino físico"
+        ],
+        "data": "2023-05-10",
+        "idioma": "pt"
+      },
+      "livro": {
+        "isbn": "978-989-752-001-1",
+        "editora": "Visão e Contextos",
+        "cdu": "796.33"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-02",
+      "tipo": "livro",
+      "metadados": {
+        "titulo": {
+          "texto": "Sports Biomechanics",
+          "lingua": "en"
+        },
+        "autores": [
+          "Duarte Mendes"
+        ],
+        "assunto": "Biomecânica",
+        "descricao": "Estudo sobre movimento humano no desporto.",
+        "termos": [
+          "movimento humano"
+        ],
+        "data": "2022-09-14",
+        "idioma": "en"
+      },
+      "livro": {
+        "isbn": "978-989-752-002-8",
+        "editora": "Human Kinetics",
+        "cdu": "612.76"
+      },
+      "relacoes": [
+        {
+          "destino": "D-01",
+          "descricao": "Complementa o treino físico"
+        }
+      ],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-03",
+      "tipo": "livro",
+      "metadados": {
+        "titulo": {
+          "texto": "Fisiologia do Exercício",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Rui Silva"
+        ],
+        "assunto": "Fisiologia",
+        "descricao": "Explica o esforço cardiovascular em atletas.",
+        "termos": [
+          "cardiovascular"
+        ],
+        "data": "2021-04-20",
+        "idioma": "pt"
+      },
+      "livro": {
+        "isbn": "978-972-722-003-5",
+        "editora": "Lidel",
+        "cdu": "612.01"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-04",
+      "tipo": "livro",
+      "metadados": {
+        "titulo": {
+          "texto": "Psicologia do Desporto",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Gonçalo Ribeiro"
+        ],
+        "assunto": "Psicologia",
+        "descricao": "Manual sobre motivação e concentração.",
+        "termos": [
+          "motivação"
+        ],
+        "data": "2023-11-02",
+        "idioma": "pt"
+      },
+      "livro": {
+        "isbn": "978-989-752-004-2",
+        "editora": "Prime Books",
+        "cdu": "796.01"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-05",
+      "tipo": "livro",
+      "metadados": {
+        "titulo": {
+          "texto": "Gestão de Clubes",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Ana Martins"
+        ],
+        "assunto": "Gestão",
+        "descricao": "Organização de eventos desportivos locais.",
+        "termos": [
+          "eventos desportivos"
+        ],
+        "data": "2024-01-18",
+        "idioma": "pt"
+      },
+      "livro": {
+        "isbn": "978-972-004-005-9",
+        "editora": "Porto Editora",
+        "cdu": "796.06"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-08",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-06",
+      "tipo": "artigo",
+      "metadados": {
+        "titulo": {
+          "texto": "Training status and match activity of professional soccer players throughout a season",
+          "lingua": "en"
+        },
+        "autores": [
+          "João R. Silva",
+          "José Magalhães",
+          "António Ascensão",
+          "André F. Seabra",
+          "António N. Rebelo"
+        ],
+        "assunto": "Futebol",
+        "data": "2013-01-01",
+        "idioma": "en"
+      },
+      "artigo": {
+        "doi": "10.1519/JSC.0b013e31824e1946",
+        "revista": "Journal of Strength and Conditioning Research, 27(1): 20–30"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-07",
+      "tipo": "artigo",
+      "metadados": {
+        "titulo": {
+          "texto": "Knee Injury Prevention",
+          "lingua": "en"
+        },
+        "autores": [
+          "Pedro Queirós"
+        ],
+        "assunto": "Andebol",
+        "descricao": "Exercícios para prevenir lesões no joelho.",
+        "termos": [
+          "lesões no joelho"
+        ],
+        "data": "2024-10-03",
+        "idioma": "en"
+      },
+      "artigo": {
+        "doi": "10.1136/andebol2024.02",
+        "revista": "Sports Medicine Journal"
+      },
+      "relacoes": [
+        {
+          "destino": "D-02",
+          "descricao": "Aplica biomecânica"
+        }
+      ],
+      "registo": {
+        "curador": "VAsco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-08",
+      "tipo": "artigo",
+      "metadados": {
+        "titulo": {
+          "texto": "Recuperação em Triatlo",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Joana Pinto"
+        ],
+        "assunto": "Triatlo",
+        "descricao": "Controlo da frequência cardíaca matinal.",
+        "termos": [
+          "frequência cardíaca"
+        ],
+        "data": "2024-07-22",
+        "idioma": "pt"
+      },
+      "artigo": {
+        "doi": "10.1007/triatlo2024.03",
+        "revista": "Applied Physiology"
+      },
+      "relacoes": [
+        {
+          "destino": "D-03",
+          "descricao": "Baseado em fisiologia"
+        }
+      ],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-09",
+      "tipo": "artigo",
+      "metadados": {
+        "titulo": {
+          "texto": "Hydration in Marathon",
+          "lingua": "en"
+        },
+        "autores": [
+          "Nuno Rodrigues"
+        ],
+        "assunto": "Atletismo",
+        "descricao": "Estratégias de hidratação na maratona.",
+        "termos": [
+          "hidratação"
+        ],
+        "data": "2025-01-15",
+        "idioma": "en"
+      },
+      "artigo": {
+        "doi": "10.1123/maratona2025.04",
+        "revista": "Sport Nutrition"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-10",
+      "tipo": "artigo",
+      "metadados": {
+        "titulo": {
+          "texto": "Pases en Balonmano",
+          "lingua": "es"
+        },
+        "autores": [
+          "Lucas Serrano"
+        ],
+        "assunto": "Andebol",
+        "descricao": "Análise de eficácia ofensiva por passe.",
+        "termos": [
+          "eficácia ofensiva"
+        ],
+        "data": "2025-09-08",
+        "idioma": "es"
+      },
+      "artigo": {
+        "doi": "10.1016/balonmano2025.05",
+        "revista": "Human Movement"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-11",
+      "tipo": "tese",
+      "metadados": {
+        "titulo": {
+          "texto": "Fadiga em Futebolistas",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Filipe Moreira"
+        ],
+        "assunto": "Futebol",
+        "descricao": "Avaliação do salto vertical após jogo.",
+        "termos": [
+          "salto vertical"
+        ],
+        "data": "2025-07-14",
+        "idioma": "pt"
+      },
+      "tese": {
+        "grau": "Mestrado",
+        "ano": 2025,
+        "nota": 18.5
+      },
+      "relacoes": [
+        {
+          "destino": "D-06",
+          "descricao": "Ligado à carga de sprint"
+        }
+      ],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-12",
+      "tipo": "tese",
+      "metadados": {
+        "titulo": {
+          "texto": "Força na Natação Pura",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Cláudia Barbosa"
+        ],
+        "assunto": "Natação",
+        "descricao": "Medição da força na braçada de crol.",
+        "termos": [
+          "braçada de crol"
+        ],
+        "data": "2024-11-25",
+        "idioma": "pt"
+      },
+      "tese": {
+        "grau": "Doutoramento",
+        "ano": 2024,
+        "nota": 19.0
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-13",
+      "tipo": "tese",
+      "metadados": {
+        "titulo": {
+          "texto": "Sono no Basquetebol",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Bruno Cardoso"
+        ],
+        "assunto": "Basquetebol",
+        "descricao": "Relação entre sono e rendimento desportivo.",
+        "termos": [
+          "sono"
+        ],
+        "data": "2025-06-28",
+        "idioma": "pt"
+      },
+      "tese": {
+        "grau": "Licenciatura",
+        "ano": 2025,
+        "nota": 17.0
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-14",
+      "tipo": "tese",
+      "metadados": {
+        "titulo": {
+          "texto": "Sprint Injury Risk",
+          "lingua": "en"
+        },
+        "autores": [
+          "Sara Monteiro"
+        ],
+        "assunto": "Atletismo",
+        "descricao": "Risco de lesão nos isquiotibiais.",
+        "termos": [
+          "isquiotibiais"
+        ],
+        "data": "2026-03-11",
+        "idioma": "en"
+      },
+      "tese": {
+        "grau": "Mestrado",
+        "ano": 2026
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": false,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "pendente"
+      }
+    },
+    {
+      "id": "D-15",
+      "tipo": "tese",
+      "metadados": {
+        "titulo": {
+          "texto": "Força no Voleibol",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Tiago Nogueira"
+        ],
+        "assunto": "Voleibol",
+        "descricao": "Treino pliométrico para salto no bloco.",
+        "termos": [
+          "pliométrico"
+        ],
+        "data": "2023-07-19",
+        "idioma": "pt"
+      },
+      "tese": {
+        "grau": "Licenciatura",
+        "ano": 2023,
+        "nota": 16.5
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-16",
+      "tipo": "relatorio",
+      "metadados": {
+        "titulo": {
+          "texto": "Exames Médico-Desportivos",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Gabinete de Desporto"
+        ],
+        "assunto": "Medicina Desportiva",
+        "descricao": "Regras de exame médico anual para atletas.",
+        "termos": [
+          "exame médico"
+        ],
+        "data": "2025-10-01",
+        "idioma": "pt"
+      },
+      "relatorio": {
+        "entidade": "ISPGAYA",
+        "ano": 2025
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-17",
+      "tipo": "relatorio",
+      "metadados": {
+        "titulo": {
+          "texto": "Inspeção a Relvados",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Laboratório Desportivo"
+        ],
+        "assunto": "Instalações",
+        "descricao": "Testes de absorção de impacto em campos.",
+        "termos": [
+          "absorção de impacto"
+        ],
+        "data": "2025-04-18",
+        "idioma": "pt"
+      },
+      "relatorio": {
+        "entidade": "FPF",
+        "ano": 2025
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-18",
+      "tipo": "relatorio",
+      "metadados": {
+        "titulo": {
+          "texto": "Concussion Guide",
+          "lingua": "en"
+        },
+        "autores": [
+          "Comissão de Rugby"
+        ],
+        "assunto": "Rugby",
+        "descricao": "Guia de retorno após concussão.",
+        "termos": [
+          "concussão"
+        ],
+        "data": "2024-12-03",
+        "idioma": "en"
+      },
+      "relatorio": {
+        "entidade": "Federação de Rugby",
+        "ano": 2024
+      },
+      "relacoes": [
+        {
+          "destino": "D-16",
+          "descricao": "Completa a norma médica"
+        }
+      ],
+      "registo": {
+        "curador": "VAsco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-19",
+      "tipo": "relatorio",
+      "metadados": {
+        "titulo": {
+          "texto": "Desporto Universitário 2025",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Associação Académica"
+        ],
+        "assunto": "Desporto Escolar",
+        "descricao": "Resultados nos campeonatos universitários.",
+        "termos": [
+          "campeonatos universitários"
+        ],
+        "data": "2025-11-20",
+        "idioma": "pt"
+      },
+      "relatorio": {
+        "entidade": "ISPGAYA",
+        "ano": 2025
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-20",
+      "tipo": "relatorio",
+      "metadados": {
+        "titulo": {
+          "texto": "Controlo Antidopagem",
+          "lingua": "pt"
+        },
+        "autores": [
+          "Autoridade Antidopagem"
+        ],
+        "assunto": "Ética Desportiva",
+        "descricao": "Normas do passaporte biológico desportivo.",
+        "termos": [
+          "passaporte biológico"
+        ],
+        "data": "2026-01-10",
+        "idioma": "pt"
+      },
+      "relatorio": {
+        "entidade": "ADoP Portugal",
+        "ano": 2026
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    }
+  ]
+}

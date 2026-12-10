@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catálogo BiblioPI",
+    "$id": "http://ispgaya.pt/pi/bibliopi/catalogo.schema.json",
+  "description": "Regras do catálogo de documentos do BiblioPI",
+  "type": "object",
+  "properties": {
+    "metainformacao": { "$ref": "#/$defs/MetainformacaoType" },
+    "documentos": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DocumentoType" },
+      "minItems": 1
+    }
+  },
+  "required": ["metainformacao", "documentos"],
+
+  "$defs": {
+    "IdType": { "type": "string", "pattern": "^D-[0-9]{2}$" },
+    "ISBN-13": { "type": "string", "pattern": "^97[89]-[0-9]{3}-[0-9]{3}-[0-9]{3}-[0-9]$" },
+    "DOI": { "type": "string", "pattern": "^10\\.[0-9]{4}/[A-Za-z0-9.]+$" },
+    "CDU": { "type": "string", "pattern": "^[0-9]{3}(\\.[0-9]{1,2})?$" },
+    "TipoDocType": { "type": "string", "enum": ["livro", "artigo", "tese", "relatorio"] },
+    "AnoType": { "type": "integer", "minimum": 1950, "maximum": 2026 },
+    "TextoType": { "type": "string", "minLength": 2, "maxLength": 120 },
+    "NotaType": { "type": "number", "minimum": 0, "maximum": 20, "multipleOf": 0.01 },
+
+    "MetadadosType": {
+      "type": "object",
+      "properties": {
+        "titulo": {
+          "type": "object",
+          "properties": {
+            "texto": { "$ref": "#/$defs/TextoType" },
+            "lingua": { "type": "string" }
+          },
+          "required": ["texto"]
+        },
+        "autores": { "type": "array", "items": { "$ref": "#/$defs/TextoType" }, "minItems": 1 },
+        "assunto": { "$ref": "#/$defs/TextoType" },
+        "descricao": { "type": "string" },
+        "termos": { "type": "array", "items": { "type": "string" } },
+        "data": { "type": "string", "format": "date" },
+        "idioma": { "type": "string" }
+      },
+      "required": ["titulo", "autores", "assunto"]
+    },
+
+    "LivroType": {
+      "type": "object",
+      "properties": {
+        "isbn": { "$ref": "#/$defs/ISBN-13" },
+        "editora": { "$ref": "#/$defs/TextoType" },
+        "cdu": { "$ref": "#/$defs/CDU" }
+      },
+      "required": ["isbn", "editora", "cdu"]
+    },
+    "ArtigoType": {
+      "type": "object",
+      "properties": {
+        "doi": { "$ref": "#/$defs/DOI" },
+        "revista": { "$ref": "#/$defs/TextoType" }
+      },
+      "required": ["doi", "revista"]
+    },
+    "TeseType": {
+      "type": "object",
+      "properties": {
+        "grau": { "$ref": "#/$defs/TextoType" },
+        "ano": { "$ref": "#/$defs/AnoType" },
+        "nota": { "$ref": "#/$defs/NotaType" }
+      },
+      "required": ["grau", "ano"]
+    },
+    "RelatorioType": {
+      "type": "object",
+      "properties": {
+        "entidade": { "$ref": "#/$defs/TextoType" },
+        "ano": { "$ref": "#/$defs/AnoType" }
+      },
+      "required": ["entidade", "ano"]
+    },
+    "RelacaoType": {
+      "type": "object",
+      "properties": {
+        "destino": { "$ref": "#/$defs/IdType" },
+        "descricao": { "$ref": "#/$defs/TextoType" }
+      },
+      "required": ["destino", "descricao"]
+    },
+    "RegistoType": {
+      "type": "object",
+      "properties": {
+        "curador": { "$ref": "#/$defs/TextoType" },
+        "publico": { "type": "boolean" },
+        "repositorio": { "type": "string" },
+        "data": { "type": "string", "format": "date" },
+        "estado": { "type": "string" }
+      },
+      "required": ["curador", "data", "estado"]
+    },
+
+    "DocumentoType": {
+      "type": "object",
+      "properties": {
+        "id": { "$ref": "#/$defs/IdType" },
+        "tipo": { "$ref": "#/$defs/TipoDocType" },
+        "metadados": { "$ref": "#/$defs/MetadadosType" },
+        "livro": { "$ref": "#/$defs/LivroType" },
+        "artigo": { "$ref": "#/$defs/ArtigoType" },
+        "tese": { "$ref": "#/$defs/TeseType" },
+        "relatorio": { "$ref": "#/$defs/RelatorioType" },
+        "relacoes": { "type": "array", "items": { "$ref": "#/$defs/RelacaoType" } },
+        "registo": { "$ref": "#/$defs/RegistoType" }
+      },
+      "required": ["id", "tipo", "metadados", "registo"],
+      "oneOf": [
+        { "required": ["livro"] },
+        { "required": ["artigo"] },
+        { "required": ["tese"] },
+        { "required": ["relatorio"] }
+      ],
+      "additionalProperties": false
+    },
+
+    "MetainformacaoType": {
+      "type": "object",
+      "properties": {
+        "schema_version": { "type": "string" },
+        "gerado_em": { "type": "string", "format": "date-time" },
+        "autores": { "type": "array", "items": { "$ref": "#/$defs/TextoType" }, "minItems": 1, "uniqueItems": true },
+        "origem": { "type": "string", "format": "uri" },
+        "confidencialidade": { "type": "string" },
+        "contacto": { "type": "string", "format": "email" }
+      },
+      "required": ["schema_version", "gerado_em", "origem"]
+    }
+  }
+}

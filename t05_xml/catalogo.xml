@@ -123,11 +123,12 @@
     <dc:creator>André F. Seabra</dc:creator>
     <dc:creator>António N. Rebelo</dc:creator>
     <dc:subject>Futebol</dc:subject>
-    <dc:date>2013-01</dc:date>
+    <dc:description>Estudo da condição física e da atividade competitiva de jogadores profissionais de futebol ao longo de uma época.</dc:description>
+    <dc:date>2013-01-01</dc:date>
     <dc:language>en</dc:language>
   </metadados>
   <artigo>
-    <doi>10.1519/JSC.0b013e31824e1946</doi>
+    <doi>10.1519/jsc.0b013e31824e1946</doi>
     <revista>Journal of Strength and Conditioning Research, 27(1): 20–30</revista>
   </artigo>
     <adm:registo curador="Vasco">

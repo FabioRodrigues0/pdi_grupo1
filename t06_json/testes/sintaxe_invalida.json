@@ -1,0 +1,47 @@
+{
+    // ficheiro invalido
+  "metainformacao": {
+    "schema_version": "1.0",
+    "gerado_em": "2026-12-10T10:54:14Z",
+    "origem": "http://ispgaya.pt/pi/bibliopi",
+    "confidencialidade": "publico",
+    "contacto": "biblioteca@ispgaya.pt",
+    "versao_catalogo": "1.0",
+    "tema": "Desporto"
+  },
+  "documentos": [;
+    {
+      "id": "D-01",
+      "tipo": livro,
+      "metadados": {
+        "titulo": {
+          "texto": <Treino no Futebol>,
+          "lingua": "pt"
+        },
+        "autores": [
+          "Jorge Castelo"
+        ],
+        "assunto": "Futebol",
+        "descricao": "Livro sobre treino físico e tática.",
+        "termos": [
+          "treino físico"
+        ],
+        "data": "2023-05-10",
+        "idioma": "pt"
+      },
+      "livro": {
+        "isbn": "978-989-752-001-1",
+        "editora": "Visão e Contextos",
+        "cdu": "796.33"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": verdade,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    }
+  ]
+}

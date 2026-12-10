@@ -1,0 +1,102 @@
+{
+  "metainformacao": {
+    "schema_version": "1.0",
+    "gerado_em": "2026-12-10T10:54:14Z",
+    "origem": "http://ispgaya.pt/pi/bibliopi",
+    "confidencialidade": "publico",
+    "contacto": "biblioteca@ispgaya.pt",
+    "versao_catalogo": "1.0",
+    "tema": "Desporto"
+  },
+  "documentos": [
+    {
+      "id": "D-7",
+      "tipo": "livro",
+      "metadados": {
+        "titulo": {
+          "texto": "Treino no Futebol",
+          "lingua": "pt"
+        },
+        "autores": [],
+        "assunto": "Futebol",
+        "descricao": "Livro sobre treino físico e tática.",
+        "termos": [
+          "treino físico"
+        ],
+        "data": "2023-05-10",
+        "idioma": "pt"
+      },
+      "livro": {
+        "isbn": "978-989-752-001-1",
+        "editora": "Visão e Contextos",
+        "cdu": "796.33"
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-02",
+      "tipo": "caderneta",
+      "metadados": {
+        "titulo": {
+          "texto": "Sports Biomechanics",
+          "lingua": "en"
+        },
+        "autores": [
+          "Duarte Mendes"
+        ],
+        "assunto": "Biomecânica",
+        "descricao": "Estudo sobre movimento humano no desporto.",
+        "termos": [
+          "movimento humano"
+        ],
+        "data": "2023-17-45",
+        "idioma": "en"
+      },
+      "livro": {
+        "isbn": "97-98-72-2-89",
+        "editora": "Human Kinetics",
+        "cdu": "612.76"
+      },
+      "relacoes": [
+        {
+          "destino": "D-01",
+          "descricao": "Complementa o treino físico"
+        }
+      ],
+      "registo": {
+        "curador": "Vasco",
+        "publico": true,
+        "repositorio": "BiblioPI",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    },
+    {
+      "id": "D-03",
+      "tipo": "tese",
+      "metadados": {
+        "titulo": { "texto": "Carga de Sprint no Futebol", "lingua": "pt" },
+        "autores": ["Rui Costa"],
+        "assunto": "Futebol"
+      },
+      "tese": {
+        "grau": "Mestrado",
+        "ano": 2025,
+        "nota": 25
+      },
+      "relacoes": [],
+      "registo": {
+        "curador": "Vasco",
+        "data": "2026-12-09",
+        "estado": "aprovado"
+      }
+    }
+  ]
+}
