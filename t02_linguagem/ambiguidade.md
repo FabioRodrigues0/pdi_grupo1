@@ -311,7 +311,7 @@ SE categoria = "rara" ENTÃO
 
 - Teixeira, H. (2026). *Aula 6 – Ambiguidade, semântica, mapas e ontologia*. ISPGAYA.
 - Teixeira, H. (2026). *Aula 5 - HTML, XML E JSON.*. ISPGAYA.
-- Prezia, D. J. (s.d.). *Ambiguidade* [Apresentação de diapositivos]. SlideShare. https://pt.slideshare.net/slideshow/ambiguidade-44934255/44934255 (consultado em 12/11/2026)
-- https://www.w3schools.com/ (consultado em 18/11/2026)
-- https://www.xmlvalidation.com/ (consultado em 18/11/2026)
-- https://jsonlint.com/ (consultado em 18/11/2026)
+- Prezia, D. J. (s.d.). [*Ambiguidade*](https://pt.slideshare.net/slideshow/ambiguidade-44934255/44934255) [Apresentação de diapositivos]. SlideShare. (consultado em 12/11/2026)
+- W3Schools. (s.d.). [*W3Schools Online Web Tutorials*](https://www.w3schools.com/) (consultado em 18/11/2026)
+- XMLValidation.com. (s.d.). [*XML Validation*](https://www.xmlvalidation.com/) (consultado em 18/11/2026)
+- JSONLint. (s.d.). [*JSONLint – The JSON Validator*](https://jsonlint.com/) (consultado em 18/11/2026)

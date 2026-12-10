@@ -148,13 +148,9 @@ Quando a ocupação chega aos 85%, os ficheiros que deixaram de ser consultados 
 
 ## Referências
 
-- Amazon Web Services. (s.d.). *O que é armazenamento de objetos?* https://aws.amazon.com/pt/what-is/object-storage/ (consultado em 07/12/2026) 
-- Comité Europeu para a Proteção de Dados. (s.d.). *Princípios básicos*. https://www.edpb.europa.eu/topics/key-gdpr-concepts/basic-principles_pt (consultado em 07/12/2026)
-- Dell Technologies. (s.d.). *PowerEdge: What are the different RAID levels and their specifications*. https://www.dell.com/support/kbdoc/en-us/000128635 (consultado em 07/12/2026)
-- Google Cloud. (s.d.). *Armazenamento de objetos x armazenamento em blocos x armazenamento de arquivos*. https://cloud.google.com/discover/object-vs-block-vs-file-storage?hl=pt-BR (consultado em 07/12/2026) 
-- Lei n.º 58/2019, de 8 de agosto. Assegura a execução, na ordem jurídica nacional, do Regulamento (UE) 2016/679. *Diário da República*. https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982 
-- Seagate. (s.d.). *Níveis de RAID*. https://www.seagate.com/pt/pt/manuals/software/raid-manager/raid-levels/ (consultado em 07/12/2026)
-- TechTarget. (s.d.). *How the 3-2-1-1-0 backup rule reflects modern needs*. https://www.techtarget.com/searchDataBackup/tip/How-the-3-2-1-1-0-backup-rule-reflects-modern-needs (consultado em 07/12/2026)
+- Amazon Web Services. (s.d.). [*O que é armazenamento de objetos?*](https://aws.amazon.com/pt/what-is/object-storage/) (consultado em 07/12/2026)
+- Dell Technologies. (s.d.). [*PowerEdge: What are the different RAID levels and their specifications*](https://www.dell.com/support/kbdoc/en-us/000128635) (consultado em 07/12/2026)
+- Seagate. (s.d.). [*Níveis de RAID*](https://www.seagate.com/pt/pt/manuals/software/raid-manager/raid-levels/) (consultado em 07/12/2026)
 - Teixeira, H. (2026). *Aula 3 – Armazenamento e Recuperação* [Diapositivos]. ISPGAYA.
 - Teixeira, H. (2026). *Aula 3 – Exercício 1: Conceção de uma infraestrutura de armazenamento e gestão da informação* [Enunciado e resolução]. ISPGAYA.
-- Veeam. (s.d.). *O que é a regra 3-2-1 de backup?* https://www.veeam.com/blog/pt/321-backup-rule.html (consultado em 07/12/2026)
+- Veeam. (s.d.). [*O que é a regra 3-2-1 de backup?*](https://www.veeam.com/blog/pt/321-backup-rule.html) (consultado em 07/12/2026)
