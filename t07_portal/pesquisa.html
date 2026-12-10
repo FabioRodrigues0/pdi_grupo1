@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <title>Pesquisa</title>
+
+</head>
+
+<body>
+  <header>
+    <h1>Requisição</h1>
+  </header>
+  <main>
+    <div>
+      <nav>
+        <ul>
+        <li>
+          <a href="./index.html">
+            Index
+          </a>
+          </li>
+          <li>
+          <a href="./catalogo.html">
+            Catalogo
+          </a>
+          </li>
+          <li>
+          <a href="./requisicao.html">
+            Requisição
+          </a>
+          </li>
+          <li>
+          <a href="#">
+            Pesquisa
+          </a>
+          </li>
+        </ul>
+      </nav>
+      <section>
+        <h2>Pesquisa</h2>
+        <aside>
+          <search>
+          <form action="./documentos/" method="get">
+            <fieldset>
+              <legend>Verificar no Catalogo</legend>
+
+                <label for="documento">Pesquisar:</label>
+
+                <input
+                  type="search"
+                  id="documento"
+                  name="documento"
+                  list="documentos"
+                  placeholder="Pesquisar..."
+                  required
+                >
+
+                <datalist id="documentos">
+                  <option value="doc-livro.html" label="Treino no Futebol">
+                  <option>Sports Biomechanics</option>
+                  <option>Fisiologia do Exercício</option>
+                  <option>Psicologia do Desporto</option>
+                  <option>Gestão de Clubes</option>
+                  <option value="doc-artigo.html" label="Training status and match activity of professional soccer players throughout a season">
+                  <option>Knee Injury Prevention</option>
+                  <option>Recuperação em Triatlo</option>
+                  <option>Hydration in Marathon</option>
+                  <option>Pases en Balonmano</option>
+                  <option value="doc-tese.html" label="Fadiga em Futebolistas">
+                  <option>Força na Natação Pura</option>
+                  <option>Sono no Basquetebol</option>
+                  <option>Sprint Injury Risk</option>
+                  <option>Força no Voleibol</option>
+                  <option>Exames Médico-Desportivos</option>
+                  <option>Inspeção a Relvados</option>
+                  <option>Concussion Guide</option>
+                  <option>Desporto Universitário 2025</option>
+                  <option>Controlo Antidopagem</option>
+                </datalist>
+
+                <button type="submit">Pesquisar</button>
+            </fieldset>
+          </form>
+          </search>
+        </aside>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>BiblioPI — biblioteca de desporto</p>
+    <address>Grupo 9, Ispgaya</address>
+  </footer>
+</body>
+
+</html>
