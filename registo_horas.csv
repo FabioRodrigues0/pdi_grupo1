@@ -11,7 +11,7 @@ data;aluno_numero;tarefa;atividade;horas
 2026-12-02;2025111053;T2; Finalização das Regras;1,0
 2026-12-02;2025111053;T8; Armazenamento;3,0
 2026-12-02;2025111053;T8; Finalização do Armazenamento;2,0
-2026-12-08;2025111557;T7;Paginas de detalhe;1,0
+2026-12-08;2025104897;T5; Elaboraçãp do XML;5,0
 2026-12-09;2025111053;TEORICA;Resposta a algumas perguntas;3,0
 2026-12-09;2025111557;T7;Conclução da pagina catalogo.html e registo das evidencias;3,0
 2026-12-09;2025104897;TEORICA;Resposta a algumas perguntas;3,0
@@ -20,3 +20,6 @@ data;aluno_numero;tarefa;atividade;horas
 2026-12-09;2025111053;T6; Catalogo Json e incio do Schema;3,0
 2026-12-10;2025111053;T6;2º Parte do Schema e testes;3,0
 2026-12-11;2025111053;T6; Conclusao T6 ;3,0
+2026-12-11;2025111053;Conclusao; Revisão do trabalho e conclusao;3,0
+2026-12-10;2025111557;Conclusao; Revisão do trabalho e conclusao;3,0
+2026-12-09;2025104897;Conclusao; Revisão do trabalho e conclusao;3,0

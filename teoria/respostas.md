@@ -1,7 +1,12 @@
   # QUESTÕES PARTE TEÓRICA 
 
-  1. Dados são elementos bruos, isolados e sem contexto. Informação é o resultado do processamento e interpretação de dados, atribuindo-lhes um significado útil para a tomada de decisões. Conhecimento tem que ver com a deliberação sobre que procedimentos seguir face àS informações que nos são fornecidas. Por exemplo, um medico tomar a decisão de seguir com um procedimento difícil sobre um jovem mas escolher não o fazer com uma pessa idosa, ambos sofrendo da mesma doença.
+  1. Dados são elementos bruos, isolados e sem contexto. Informação é o resultado do processamento e interpretação de dados, atribuindo-lhes um significado útil para a tomada de decisões. Conhecimento tem que ver com a deliberação sobre que procedimentos seguir face às informações que nos são fornecidas. Por exemplo, um medico tomar a decisão de seguir com um procedimento difícil sobre um jovem mas escolher não o fazer com uma pessa idosa, ambos sofrendo da mesma doença.
 
+  Etapas de um documento no registo da biblioPI:_<br>
+    - **Registo:** inserção dos dados no sistema exemplo Titulo ou ISBN. *Risco:* Erro humano na digitação;_<br>
+    - **Codificação:** traduzir dados numa linguagem que a máquina perceba. *Risco:* Erro de codificação de caracteres, se não usado UTF-8;_<br>
+    - **Armazenamento:** inserção num sistema de base de dados. *Risco:* Não gravar no final;_<br>
+    - **Recuperação:** pesquisa no catálogo e encontra o livro. *Risco:* Não ser encontrado o documento por ambiguidade de metadados. Exemplo um assunto mal classificado.
 
   2. Regras: a linguagem natural não possui regras muito rígidas, podendo assumer várias formas dentro da mesma linguagem. Uma linguagem estruturada já possui regras muito bem definidas e rigorosas.
 

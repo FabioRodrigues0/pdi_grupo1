@@ -1,7 +1,7 @@
 # Armazenamento e backup - BiblioPI
 ## 1. Proposta de armazenamento
 
-> O arquivo fisico fica nas instalacões da biblioteca, o BiblioPI guarda registos (catalogos, emprestimos) e as versoes digitais (REVER COM O RESTANTE DO TRABALHO para bater certo)
+> O arquivo fisico fica nas instalacões da biblioteca, o BiblioPI guarda registos (catalogos, emprestimos) e as versoes digitais dos documentos;
 
 | Tipo de dados | Tecnologia | Nível da hierarquia | Porquê este nível |
 |---|---|---|---|
