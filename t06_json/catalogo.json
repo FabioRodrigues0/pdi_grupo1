@@ -12,6 +12,7 @@
     {
       "id": "D-01",
       "tipo": "livro",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Treino no Futebol",
@@ -45,6 +46,7 @@
     {
       "id": "D-02",
       "tipo": "livro",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Sports Biomechanics",
@@ -83,6 +85,7 @@
     {
       "id": "D-03",
       "tipo": "livro",
+      "categoria": "reserva",
       "metadados": {
         "titulo": {
           "texto": "Fisiologia do Exercício",
@@ -116,6 +119,7 @@
     {
       "id": "D-04",
       "tipo": "livro",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Psicologia do Desporto",
@@ -149,6 +153,7 @@
     {
       "id": "D-05",
       "tipo": "livro",
+      "categoria": "rara",
       "metadados": {
         "titulo": {
           "texto": "Gestão de Clubes",
@@ -182,6 +187,7 @@
     {
       "id": "D-06",
       "tipo": "artigo",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Training status and match activity of professional soccer players throughout a season",
@@ -195,6 +201,8 @@
           "António N. Rebelo"
         ],
         "assunto": "Futebol",
+        "descricao": "Estudo da condição física e da atividade competitiva de jogadores profissionais de futebol ao longo de uma época.",
+        "termos": [],
         "data": "2013-01-01",
         "idioma": "en"
       },
@@ -209,11 +217,13 @@
         "repositorio": "BiblioPI",
         "data": "2026-12-09",
         "estado": "aprovado"
+        
       }
     },
     {
       "id": "D-07",
       "tipo": "artigo",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Knee Injury Prevention",
@@ -251,6 +261,7 @@
     {
       "id": "D-08",
       "tipo": "artigo",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Recuperação em Triatlo",
@@ -288,6 +299,7 @@
     {
       "id": "D-09",
       "tipo": "artigo",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Hydration in Marathon",
@@ -320,6 +332,7 @@
     {
       "id": "D-10",
       "tipo": "artigo",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Pases en Balonmano",
@@ -352,6 +365,7 @@
     {
       "id": "D-11",
       "tipo": "tese",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Fadiga em Futebolistas",
@@ -390,6 +404,7 @@
     {
       "id": "D-12",
       "tipo": "tese",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Força na Natação Pura",
@@ -423,6 +438,7 @@
     {
       "id": "D-13",
       "tipo": "tese",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Sono no Basquetebol",
@@ -456,6 +472,7 @@
     {
       "id": "D-14",
       "tipo": "tese",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Sprint Injury Risk",
@@ -488,6 +505,7 @@
     {
       "id": "D-15",
       "tipo": "tese",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Força no Voleibol",
@@ -521,6 +539,7 @@
     {
       "id": "D-16",
       "tipo": "relatorio",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Exames Médico-Desportivos",
@@ -553,6 +572,7 @@
     {
       "id": "D-17",
       "tipo": "relatorio",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Inspeção a Relvados",
@@ -585,6 +605,7 @@
     {
       "id": "D-18",
       "tipo": "relatorio",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Concussion Guide",
@@ -622,6 +643,7 @@
     {
       "id": "D-19",
       "tipo": "relatorio",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Desporto Universitário 2025",
@@ -654,6 +676,7 @@
     {
       "id": "D-20",
       "tipo": "relatorio",
+      "categoria": "geral",
       "metadados": {
         "titulo": {
           "texto": "Controlo Antidopagem",

@@ -51,6 +51,15 @@
     </xs:restriction>
   </xs:simpleType>
 
+    <!-- categoria do documento em linha com regras da T2 -->
+  <xs:simpleType name="CategoriaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="geral"/>
+      <xs:enumeration value="reserva"/>
+      <xs:enumeration value="rara"/>
+    </xs:restriction>
+  </xs:simpleType>
+
   <!-- minInclusive / maxInclusive: ano -->
   <xs:simpleType name="AnoType">
     <xs:restriction base="xs:integer">
@@ -143,6 +152,7 @@
     </xs:sequence>
     <xs:attribute name="id" type="tns:IdType" use="required"/>
     <xs:attribute name="tipo" type="tns:TipoDocType" use="required"/>
+    <xs:attribute name="categoria" type="tns:CategoriaType" use="optional" default="geral"/>
   </xs:complexType>
 
   <xs:complexType name="CatalogoType">

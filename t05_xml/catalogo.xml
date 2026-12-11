@@ -2,6 +2,7 @@
 <!--
   Catálogo BiblioPI - Subtema: Desporto (20 documentos de 4 tipos)
   Namespaces: omissão (bibliopi), dc (Dublin Core), adm (administrativo)
+    Categoria (regras da T2): geral por omissão; D-03 é de reserva e D-05 é rara (por ter apenas um unico exemplar))
 -->
 <catalogo xmlns="http://ispgaya.pt/pi/bibliopi"
           xmlns:dc="http://purl.org/dc/elements/1.1/"
@@ -53,7 +54,7 @@
     </adm:registo>
   </documento>
 
-  <documento id="D-03" tipo="livro">
+    <documento id="D-03" tipo="livro" categoria="reserva">
     <metadados>
       <dc:title>Fisiologia do Exercício</dc:title>
       <dc:creator>Rui Silva</dc:creator>
@@ -93,7 +94,7 @@
     </adm:registo>
   </documento>
 
-  <documento id="D-05" tipo="livro">
+  <documento id="D-05" tipo="livro" categoria="rara">
     <metadados>
       <dc:title>Gestão de Clubes</dc:title>
       <dc:creator>Ana Martins</dc:creator>
