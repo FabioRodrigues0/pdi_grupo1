@@ -31,7 +31,6 @@ PdI_GrupoX/
 │   ├── t07_w3c_index.png
 │   ├── t07_w3c_pesquisa.png
 │   └── t07_w3c_requisicao.png
-├── QuestoesTeoricas.md
 ├── README.md
 ├── registo_horas.csv
 ├── t01_registo
@@ -91,21 +90,23 @@ Cada tarefa fica com a ferramenta e os passos. O que ainda não está fechado es
 ### T01 — Registo do inquérito
 
 - **Artefactos:** `t01_registo/inquerito_dados.csv`, `t01_registo/inquerito_codebook.md`, `t01_registo/analise_inquerito.xlsx`
-- **Ferramentas:** Google Forms(inquerito_dados.csv), Notepad(inquerito_codebook.md), Google Sheets(analise_inquerito.xlsx)
+- **Ferramentas:** `Google Forms`(inquerito_dados.csv), `Google Sheets`(analise_inquerito.xlsx)
 - **Passos:**
-  1. por completar
+  1. Inquerito pelo `Google Forms`
+  2. Convertido o inquerito para o `Google Sheets`
+  3. 
 
 ### T02 — Linguagem
 
 - **Artefactos:** `t02_linguagem/regras.xml`, `t02_linguagem/regras.json`, `t02_linguagem/ambiguidade.md`
-- **Ferramenta:** por completar
+- **Ferramenta:** `JSONlint`
 - **Passos:**
   1. por completar
 
 ### T03 — Conceitos
 
 - **Artefactos:** `t03_conceitos/mapa_mental.jpg`, `t03_conceitos/mapa_conceptual.jpg`
-- **Ferramenta:** Mirio
+- **Ferramenta:** `Mirio`
 - **Passos:**
   1. por completar
 
@@ -119,7 +120,7 @@ Cada tarefa fica com a ferramenta e os passos. O que ainda não está fechado es
 ### T05 — XML / XSD
 
 - **Artefactos:** `t05_xml/catalogo.xml`, `t05_xml/catalogo.xsd`, `t05_xml/dc_subset.xsd`, `t05_xml/adm.xsd`, `t05_xml/testes/`
-- **Ferramenta:** `xmllint` (libxml2). Relatório em `t05_xml/validacao.md`.
+- **Ferramenta:** `xmllint`(libxml2)
 - **Passos:**
   1. Na pasta `t05_xml/`, validar o catálogo: `xmllint --noout --schema catalogo.xsd catalogo.xml`
   2. Confirmar que o XML partido não é bem formado: `xmllint --noout testes/nao_bem_formado.xml`
@@ -128,14 +129,14 @@ Cada tarefa fica com a ferramenta e os passos. O que ainda não está fechado es
 ### T06 — JSON
 
 - **Artefactos:** `t06_json/catalogo.json`, `t06_json/catalogo.schema.json`, `t06_json/equivalencia_xml_json.md`, `t06_json/testes/`
-- **Ferramenta:** por completar
+- **Ferramenta:** `JSONlint`
 - **Passos:**
   1. por completar
 
 ### T07 — Portal
 
 - **Artefactos:** `t07_portal/index.html`, `catalogo.html`, `pesquisa.html`, `requisicao.html`, `documentos/doc-livro.html`, `doc-artigo.html`, `doc-tese.html`
-- **Ferramenta:** W3C Markup Validation Service. Capturas em `evidencias/t07_w3c_*.png`, Emacs e Helix
+- **Ferramenta:** `W3C`, `Schema.org`
 - **Passos:**
   1. por completar
 
@@ -148,7 +149,7 @@ Cada tarefa fica com a ferramenta e os passos. O que ainda não está fechado es
 
 ### Teoria
 
-- **Artefactos:** `teoria/respostas.md`, `QuestoesTeoricas.md`
+- **Artefactos:** `teoria/respostas.md`
 - **Ferramenta:** por completar
 - **Passos:**
   1. por completar
@@ -158,8 +159,8 @@ Cada tarefa fica com a ferramenta e os passos. O que ainda não está fechado es
 | Elemento        | Número     | Tarefas       |
 | --------------- | ---------- | ------------- |
 | Fábio Rodrigues | 2025111557 | T03, T07, T09 |
-| Tiago Martino   | 2025111053 | T02, T06, T08 |
-| Vasco Almeida   | 2025104897 | T01, T04, T05 |
+| Tiago Martino   | 2025111053 | T02, T06, T08, Teoria|
+| Vasco Almeida   | 2025104897 | T01, T04, T05, Teoria |
 
 O detalhe das horas está em `registo_horas.csv`.
 
