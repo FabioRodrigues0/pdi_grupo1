@@ -10,10 +10,10 @@ Os alunos abaixo identificados, membros do grupo n.º ____ da unidade curricular
 6. O registo de horas entregue corresponde ao esforço efetivamente realizado por cada elemento;
 7. Têm conhecimento de que a violação desta declaração implica a anulação do trabalho e pode dar origem a procedimento disciplinar.
 
-Vila Nova de Gaia, ____ de ______________ de 2026
+Vila Nova de Gaia, __ __ de __ __ __ __ __ __ __ de 2026
 
-| N.º de | Nome Completo | Assinatura |
-| ------ | ------------- | ---------- |
-|        |               |            |
-|        |               |            |
-|        |               |            |
+| N.º de       | Nome Completo | Assinatura |
+| ------------ | ------------- | ---------- |
+| <br><br><br> | <br><br>      | <br><br>   |
+| <br><br><br> | <br><br>      | <br><br>   |
+| <br><br><br> | <br><br>      | <br><br>   |
