@@ -8,6 +8,45 @@ catalogo.json (diferença percentual);
 análise comparativa em pelo menos 8 critérios e 
 
 recomendação fundamentada para o BiblioPI (armazenamento, intercâmbio, API).-->
+# Erros validador Json
+
+## ficheiro: catalogo_invalido.json
+[*Site Utilizado para validar*] (https://www.jsonschemavalidator.net/)
+
+Message:
+String 'D-7' does not match regex pattern '^D-[0-9]{2}$'.
+Schema path:
+http://ispgaya.pt/pi/bibliopi/catalogo.schema.json#/$defs/IdType/Pattern
+Message:
+Array item count 0 is less than minimum count of 1.
+Schema path:
+http://ispgaya.pt/pi/bibliopi/catalogo.schema.json#/$defs/MetadadosType/properties/autores/MinimumItems
+Message:
+Value "caderneta" is not defined in enum.
+Schema path:
+http://ispgaya.pt/pi/bibliopi/catalogo.schema.json#/$defs/DocumentoType/properties/tipo/Enum
+Message:
+String '2023-17-45' does not validate against format 'date'.
+Schema path:
+http://ispgaya.pt/pi/bibliopi/catalogo.schema.json#/$defs/MetadadosType/properties/data/Format
+Message:
+String '97-98-72-2-89' does not match regex pattern '^97[89]-[0-9]{3}-[0-9]{3}-[0-9]{3}-[0-9]$'.
+Schema path:
+http://ispgaya.pt/pi/bibliopi/catalogo.schema.json#/$defs/DocumentoType/properties/livro/properties/isbn/Pattern
+Message:
+Integer 25 exceeds maximum value of 20.
+Schema path:
+http://ispgaya.pt/pi/bibliopi/catalogo.schema.json#/$defs/DocumentoType/properties/tese/properties/nota/Maximum
+
+## ficheiro: sintaxe_invalido.json
+ Error parsing JSON
+Message:
+Unexpected character encountered while parsing value: ;.
+
+Apenas aparece um erro, no entanto tem 6 erros. Apenas este validaror deteta um erro, inical, e para de ler.
+
+# Tarefas Comparativas
+
 
 ## 1. Tabela de perdas/adaptacao
 
